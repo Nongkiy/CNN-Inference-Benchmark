@@ -91,11 +91,7 @@ This public procedure verifies CSV hashes, observation ordering and per-run stat
 
 The evidence covers one laptop, one repeated image, FP32 and three runs per configuration. Boundary snapshots provide limited operating-condition information. Slow observations remain included. No claims of statistical significance, causal thermal behavior, energy efficiency or universal hardware performance follow from this experiment. Cross-machine installation remains untested.
 
-## References and citation
-
-K. He, X. Zhang, S. Ren and J. Sun, “Deep Residual Learning for Image Recognition,” CVPR, 2016, pp. 770–778, DOI 10.1109/CVPR.2016.90.
-
-G. M. Amdahl, “Validity of the Single Processor Approach to Achieving Large Scale Computing Capabilities,” AFIPS, 1967, pp. 483–485, DOI 10.1145/1465482.1465560.
+## Model provenance and licensing
 
 Model provenance and package compatibility refer to the official PyTorch sources recorded in [asset preparation](docs/ASSETS.md) and [environment documentation](ENVIRONMENT.md). External links have not been rechecked during this offline preparation.
 
