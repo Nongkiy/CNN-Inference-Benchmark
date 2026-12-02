@@ -1,0 +1,125 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 398" width="1200" height="398" role="img">
+<title>Speedup GPU W terhadap CPU</title><desc>Sumbu X: thread CPU pembanding   |   W: forward GPU resident tersinkron</desc>
+<rect x="0" y="0" width="1200" height="398" fill="white"/>
+<text x="46" y="35" fill="#182633" font-family="Arial,sans-serif" font-size="28" text-anchor="start" dominant-baseline="middle">Speedup GPU W terhadap CPU</text>
+<text x="46" y="70" fill="#526273" font-family="Arial,sans-serif" font-size="14" text-anchor="start" dominant-baseline="middle">Sumbu X: thread CPU pembanding   |   W: forward GPU resident tersinkron</text>
+<text x="80" y="98" fill="#182633" font-family="Arial,sans-serif" font-size="16" text-anchor="start" dominant-baseline="middle">Batch 1</text>
+<text x="80" y="119" fill="#526273" font-family="Arial,sans-serif" font-size="13" text-anchor="start" dominant-baseline="middle">Rasio latensi CPU / GPU W (kali)</text>
+<polyline points="80.000,314.000 391.000,314.000" fill="none" stroke="#DCE4EB" stroke-width="1"/>
+<text x="72" y="314.0" fill="#526273" font-family="Arial,sans-serif" font-size="13" text-anchor="end" dominant-baseline="middle">0</text>
+<polyline points="80.000,254.333 391.000,254.333" fill="none" stroke="#DCE4EB" stroke-width="1"/>
+<text x="72" y="254.33333333333331" fill="#526273" font-family="Arial,sans-serif" font-size="13" text-anchor="end" dominant-baseline="middle">5</text>
+<polyline points="80.000,194.667 391.000,194.667" fill="none" stroke="#DCE4EB" stroke-width="1"/>
+<text x="72" y="194.66666666666666" fill="#526273" font-family="Arial,sans-serif" font-size="13" text-anchor="end" dominant-baseline="middle">10</text>
+<polyline points="80.000,135.000 391.000,135.000" fill="none" stroke="#DCE4EB" stroke-width="1"/>
+<text x="72" y="135.0" fill="#526273" font-family="Arial,sans-serif" font-size="13" text-anchor="end" dominant-baseline="middle">15</text>
+<polyline points="80.000,135.000 80.000,314.000 391.000,314.000" fill="none" stroke="#526273" stroke-width="1"/>
+<text x="96.4349593495935" y="330" fill="#526273" font-family="Arial,sans-serif" font-size="13" text-anchor="middle" dominant-baseline="middle">1</text>
+<text x="121.71951219512195" y="330" fill="#526273" font-family="Arial,sans-serif" font-size="13" text-anchor="middle" dominant-baseline="middle">2</text>
+<text x="172.28861788617883" y="330" fill="#526273" font-family="Arial,sans-serif" font-size="13" text-anchor="middle" dominant-baseline="middle">4</text>
+<text x="222.85772357723576" y="330" fill="#526273" font-family="Arial,sans-serif" font-size="13" text-anchor="middle" dominant-baseline="middle">6</text>
+<text x="273.4268292682927" y="330" fill="#526273" font-family="Arial,sans-serif" font-size="13" text-anchor="middle" dominant-baseline="middle">8</text>
+<text x="374.5650406504065" y="330" fill="#526273" font-family="Arial,sans-serif" font-size="13" text-anchor="middle" dominant-baseline="middle">12</text>
+<circle cx="90.4349593495935" cy="143.30690535187327" r="4" fill="#0072B2"/>
+<circle cx="115.71951219512195" cy="203.07942073496707" r="4" fill="#0072B2"/>
+<circle cx="166.28861788617883" cy="221.7857232426386" r="4" fill="#0072B2"/>
+<circle cx="216.85772357723576" cy="221.38993588484198" r="4" fill="#0072B2"/>
+<circle cx="267.4268292682927" cy="242.55014572841824" r="4" fill="#0072B2"/>
+<circle cx="368.5650406504065" cy="224.22832980163696" r="4" fill="#0072B2"/>
+<rect x="92.4349593495935" y="132.19118556331577" width="8" height="8" fill="#B64A00"/>
+<rect x="117.71951219512195" y="195.62200608607395" width="8" height="8" fill="#B64A00"/>
+<rect x="168.28861788617883" y="216.17254752367225" width="8" height="8" fill="#B64A00"/>
+<rect x="218.85772357723576" y="187.7934033789302" width="8" height="8" fill="#B64A00"/>
+<rect x="269.4268292682927" y="235.05478167382077" width="8" height="8" fill="#B64A00"/>
+<rect x="370.5650406504065" y="212.609913416351" width="8" height="8" fill="#B64A00"/>
+<polyline points="98.435,143.042 102.435,139.042 106.435,143.042 102.435,147.042 98.435,143.042" fill="none" stroke="#007A59" stroke-width="2"/>
+<polyline points="123.720,172.606 127.720,168.606 131.720,172.606 127.720,176.606 123.720,172.606" fill="none" stroke="#007A59" stroke-width="2"/>
+<polyline points="174.289,200.243 178.289,196.243 182.289,200.243 178.289,204.243 174.289,200.243" fill="none" stroke="#007A59" stroke-width="2"/>
+<polyline points="224.858,237.506 228.858,233.506 232.858,237.506 228.858,241.506 224.858,237.506" fill="none" stroke="#007A59" stroke-width="2"/>
+<polyline points="275.427,228.521 279.427,224.521 283.427,228.521 279.427,232.521 275.427,228.521" fill="none" stroke="#007A59" stroke-width="2"/>
+<polyline points="376.565,225.648 380.565,221.648 384.565,225.648 380.565,229.648 376.565,225.648" fill="none" stroke="#007A59" stroke-width="2"/>
+<polyline points="96.435,140.878 121.720,192.495 172.289,214.528 222.858,218.693 273.427,236.933 374.565,222.246" fill="none" stroke="#0072B2" stroke-width="2"/>
+<text x="460" y="98" fill="#182633" font-family="Arial,sans-serif" font-size="16" text-anchor="start" dominant-baseline="middle">Batch 8</text>
+<text x="460" y="119" fill="#526273" font-family="Arial,sans-serif" font-size="13" text-anchor="start" dominant-baseline="middle">Rasio latensi CPU / GPU W (kali)</text>
+<polyline points="460.000,314.000 771.000,314.000" fill="none" stroke="#DCE4EB" stroke-width="1"/>
+<text x="452" y="314.0" fill="#526273" font-family="Arial,sans-serif" font-size="13" text-anchor="end" dominant-baseline="middle">0</text>
+<polyline points="460.000,269.250 771.000,269.250" fill="none" stroke="#DCE4EB" stroke-width="1"/>
+<text x="452" y="269.25" fill="#526273" font-family="Arial,sans-serif" font-size="13" text-anchor="end" dominant-baseline="middle">10</text>
+<polyline points="460.000,224.500 771.000,224.500" fill="none" stroke="#DCE4EB" stroke-width="1"/>
+<text x="452" y="224.5" fill="#526273" font-family="Arial,sans-serif" font-size="13" text-anchor="end" dominant-baseline="middle">20</text>
+<polyline points="460.000,179.750 771.000,179.750" fill="none" stroke="#DCE4EB" stroke-width="1"/>
+<text x="452" y="179.75" fill="#526273" font-family="Arial,sans-serif" font-size="13" text-anchor="end" dominant-baseline="middle">30</text>
+<polyline points="460.000,135.000 771.000,135.000" fill="none" stroke="#DCE4EB" stroke-width="1"/>
+<text x="452" y="135.0" fill="#526273" font-family="Arial,sans-serif" font-size="13" text-anchor="end" dominant-baseline="middle">40</text>
+<polyline points="460.000,135.000 460.000,314.000 771.000,314.000" fill="none" stroke="#526273" stroke-width="1"/>
+<text x="476.4349593495935" y="330" fill="#526273" font-family="Arial,sans-serif" font-size="13" text-anchor="middle" dominant-baseline="middle">1</text>
+<text x="501.7195121951219" y="330" fill="#526273" font-family="Arial,sans-serif" font-size="13" text-anchor="middle" dominant-baseline="middle">2</text>
+<text x="552.2886178861788" y="330" fill="#526273" font-family="Arial,sans-serif" font-size="13" text-anchor="middle" dominant-baseline="middle">4</text>
+<text x="602.8577235772358" y="330" fill="#526273" font-family="Arial,sans-serif" font-size="13" text-anchor="middle" dominant-baseline="middle">6</text>
+<text x="653.4268292682927" y="330" fill="#526273" font-family="Arial,sans-serif" font-size="13" text-anchor="middle" dominant-baseline="middle">8</text>
+<text x="754.5650406504064" y="330" fill="#526273" font-family="Arial,sans-serif" font-size="13" text-anchor="middle" dominant-baseline="middle">12</text>
+<circle cx="470.4349593495935" cy="156.52406175211757" r="4" fill="#0072B2"/>
+<circle cx="495.7195121951219" cy="230.4276753868105" r="4" fill="#0072B2"/>
+<circle cx="546.2886178861788" cy="243.91180909578256" r="4" fill="#0072B2"/>
+<circle cx="596.8577235772358" cy="256.0962218464513" r="4" fill="#0072B2"/>
+<circle cx="647.4268292682927" cy="263.151275769371" r="4" fill="#0072B2"/>
+<circle cx="748.5650406504064" cy="260.845501308099" r="4" fill="#0072B2"/>
+<rect x="472.4349593495935" y="167.65447946658566" width="8" height="8" fill="#B64A00"/>
+<rect x="497.7195121951219" y="224.24709437920757" width="8" height="8" fill="#B64A00"/>
+<rect x="548.2886178861788" y="241.63460143892559" width="8" height="8" fill="#B64A00"/>
+<rect x="598.8577235772358" y="240.86984502449846" width="8" height="8" fill="#B64A00"/>
+<rect x="649.4268292682927" y="256.765080477929" width="8" height="8" fill="#B64A00"/>
+<rect x="750.5650406504064" y="261.0037982935723" width="8" height="8" fill="#B64A00"/>
+<polyline points="478.435,162.555 482.435,158.555 486.435,162.555 482.435,166.555 478.435,162.555" fill="none" stroke="#007A59" stroke-width="2"/>
+<polyline points="503.720,227.827 507.720,223.827 511.720,227.827 507.720,231.827 503.720,227.827" fill="none" stroke="#007A59" stroke-width="2"/>
+<polyline points="554.289,242.543 558.289,238.543 562.289,242.543 558.289,246.543 554.289,242.543" fill="none" stroke="#007A59" stroke-width="2"/>
+<polyline points="604.858,255.394 608.858,251.394 612.858,255.394 608.858,259.394 604.858,255.394" fill="none" stroke="#007A59" stroke-width="2"/>
+<polyline points="655.427,262.359 659.427,258.359 663.427,262.359 659.427,266.359 655.427,262.359" fill="none" stroke="#007A59" stroke-width="2"/>
+<polyline points="756.565,254.828 760.565,250.828 764.565,254.828 760.565,258.828 756.565,254.828" fill="none" stroke="#007A59" stroke-width="2"/>
+<polyline points="476.435,163.707 501.720,228.842 552.289,244.041 602.858,252.326 653.427,262.101 754.565,260.387" fill="none" stroke="#0072B2" stroke-width="2"/>
+<text x="840" y="98" fill="#182633" font-family="Arial,sans-serif" font-size="16" text-anchor="start" dominant-baseline="middle">Batch 32</text>
+<text x="840" y="119" fill="#526273" font-family="Arial,sans-serif" font-size="13" text-anchor="start" dominant-baseline="middle">Rasio latensi CPU / GPU W (kali)</text>
+<polyline points="840.000,314.000 1151.000,314.000" fill="none" stroke="#DCE4EB" stroke-width="1"/>
+<text x="832" y="314.0" fill="#526273" font-family="Arial,sans-serif" font-size="13" text-anchor="end" dominant-baseline="middle">0</text>
+<polyline points="840.000,254.333 1151.000,254.333" fill="none" stroke="#DCE4EB" stroke-width="1"/>
+<text x="832" y="254.33333333333331" fill="#526273" font-family="Arial,sans-serif" font-size="13" text-anchor="end" dominant-baseline="middle">20</text>
+<polyline points="840.000,194.667 1151.000,194.667" fill="none" stroke="#DCE4EB" stroke-width="1"/>
+<text x="832" y="194.66666666666666" fill="#526273" font-family="Arial,sans-serif" font-size="13" text-anchor="end" dominant-baseline="middle">40</text>
+<polyline points="840.000,135.000 1151.000,135.000" fill="none" stroke="#DCE4EB" stroke-width="1"/>
+<text x="832" y="135.0" fill="#526273" font-family="Arial,sans-serif" font-size="13" text-anchor="end" dominant-baseline="middle">60</text>
+<polyline points="840.000,135.000 840.000,314.000 1151.000,314.000" fill="none" stroke="#526273" stroke-width="1"/>
+<text x="856.4349593495934" y="330" fill="#526273" font-family="Arial,sans-serif" font-size="13" text-anchor="middle" dominant-baseline="middle">1</text>
+<text x="881.719512195122" y="330" fill="#526273" font-family="Arial,sans-serif" font-size="13" text-anchor="middle" dominant-baseline="middle">2</text>
+<text x="932.2886178861788" y="330" fill="#526273" font-family="Arial,sans-serif" font-size="13" text-anchor="middle" dominant-baseline="middle">4</text>
+<text x="982.8577235772358" y="330" fill="#526273" font-family="Arial,sans-serif" font-size="13" text-anchor="middle" dominant-baseline="middle">6</text>
+<text x="1033.4268292682927" y="330" fill="#526273" font-family="Arial,sans-serif" font-size="13" text-anchor="middle" dominant-baseline="middle">8</text>
+<text x="1134.5650406504064" y="330" fill="#526273" font-family="Arial,sans-serif" font-size="13" text-anchor="middle" dominant-baseline="middle">12</text>
+<circle cx="850.4349593495934" cy="184.94634746303214" r="4" fill="#0072B2"/>
+<circle cx="875.719512195122" cy="238.54148989345848" r="4" fill="#0072B2"/>
+<circle cx="926.2886178861788" cy="260.6168477927828" r="4" fill="#0072B2"/>
+<circle cx="976.8577235772358" cy="266.15457727181297" r="4" fill="#0072B2"/>
+<circle cx="1027.4268292682927" cy="272.49135257965406" r="4" fill="#0072B2"/>
+<circle cx="1128.5650406504064" cy="272.52365240194615" r="4" fill="#0072B2"/>
+<rect x="852.4349593495934" y="170.3612476026678" width="8" height="8" fill="#B64A00"/>
+<rect x="877.719512195122" y="238.25100075804372" width="8" height="8" fill="#B64A00"/>
+<rect x="928.2886178861788" y="255.85475210562782" width="8" height="8" fill="#B64A00"/>
+<rect x="978.8577235772358" y="261.34491854190617" width="8" height="8" fill="#B64A00"/>
+<rect x="1029.4268292682927" y="268.5790472185215" width="8" height="8" fill="#B64A00"/>
+<rect x="1130.5650406504064" y="269.051549698346" width="8" height="8" fill="#B64A00"/>
+<polyline points="858.435,173.128 862.435,169.128 866.435,173.128 862.435,177.128 858.435,173.128" fill="none" stroke="#007A59" stroke-width="2"/>
+<polyline points="883.720,233.662 887.720,229.662 891.720,233.662 887.720,237.662 883.720,233.662" fill="none" stroke="#007A59" stroke-width="2"/>
+<polyline points="934.289,258.025 938.289,254.025 942.289,258.025 938.289,262.025 934.289,258.025" fill="none" stroke="#007A59" stroke-width="2"/>
+<polyline points="984.858,266.833 988.858,262.833 992.858,266.833 988.858,270.833 984.858,266.833" fill="none" stroke="#007A59" stroke-width="2"/>
+<polyline points="1035.427,272.556 1039.427,268.556 1043.427,272.556 1039.427,276.556 1035.427,272.556" fill="none" stroke="#007A59" stroke-width="2"/>
+<polyline points="1136.565,272.988 1140.565,268.988 1144.565,272.988 1140.565,276.988 1136.565,272.988" fill="none" stroke="#007A59" stroke-width="2"/>
+<polyline points="856.435,177.584 881.720,238.233 932.289,259.510 982.858,266.115 1033.427,272.542 1134.565,272.855" fill="none" stroke="#0072B2" stroke-width="2"/>
+<polyline points="52.000,350.000 74.000,350.000" fill="none" stroke="#0072B2" stroke-width="2"/>
+<text x="82" y="350" fill="#182633" font-family="Arial,sans-serif" font-size="13" text-anchor="start" dominant-baseline="middle">Geometric mean</text>
+<circle cx="204.8" cy="350" r="4" fill="#0072B2"/>
+<text x="224.8" y="350" fill="#182633" font-family="Arial,sans-serif" font-size="13" text-anchor="start" dominant-baseline="middle">Blok 1</text>
+<rect x="286.0" y="346" width="8" height="8" fill="#B64A00"/>
+<text x="310.0" y="350" fill="#182633" font-family="Arial,sans-serif" font-size="13" text-anchor="start" dominant-baseline="middle">Blok 2</text>
+<polyline points="371.200,350.000 375.200,346.000 379.200,350.000 375.200,354.000 371.200,350.000" fill="none" stroke="#007A59" stroke-width="2"/>
+<text x="395.2" y="350" fill="#182633" font-family="Arial,sans-serif" font-size="13" text-anchor="start" dominant-baseline="middle">Blok 3</text>
+<text x="46" y="379" fill="#526273" font-family="Arial,sans-serif" font-size="13" text-anchor="start" dominant-baseline="middle">primary-m7-v1 | ResNet-18 FP32 | Ryzen 5 5600H / RTX 3050 Ti Laptop | 3 blok independen</text>
+</svg>

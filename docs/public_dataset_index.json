@@ -1,0 +1,573 @@
+{
+  "kind": "Publication membership derivative from approved M8.1 per-run table",
+  "private_manifest_chain_included": false,
+  "runs": [
+    {
+      "run_id": "primary-m7-v1-B01-P01-C8b1-A01",
+      "block": 1,
+      "config": "C8b1",
+      "csv": "results/cpu_full_t8_b1_20261202_120353_825565.csv",
+      "sha256": "d6f97ae4be0fdaab30032845b7ceb3a9dca083d940e77800d2dab86366fac001"
+    },
+    {
+      "run_id": "primary-m7-v1-B01-P02-C2b1-A01",
+      "block": 1,
+      "config": "C2b1",
+      "csv": "results/cpu_full_t2_b1_20261202_120417_517545.csv",
+      "sha256": "2b79f8dfd4cabc26f0354d5be75f844ebdda2bd0eec6d35947adee91fffc1d77"
+    },
+    {
+      "run_id": "primary-m7-v1-B01-P03-C8b8-A01",
+      "block": 1,
+      "config": "C8b8",
+      "csv": "results/cpu_full_t8_b8_20261202_120456_272104.csv",
+      "sha256": "6019723676dac3129fd11beed9fa84ffa2ac577a93af834544d2ca5cb1a4236b"
+    },
+    {
+      "run_id": "primary-m7-v1-B01-P04-C1b8-A01",
+      "block": 1,
+      "config": "C1b8",
+      "csv": "results/cpu_full_t1_b8_20261202_120607_802453.csv",
+      "sha256": "1a99ea22ca5e2c34e57ca87a9781bf4d7a3033c67be19e4f7e71ffec078f626d"
+    },
+    {
+      "run_id": "primary-m7-v1-B01-P05-Eb1-A01",
+      "block": 1,
+      "config": "Eb1",
+      "csv": "results/gpu_full_compute_b1_20261202_120631_237929.csv",
+      "sha256": "55def0e31c009d94e5d234a58ef2481ed7a13b24c724b8852216f1270092f233"
+    },
+    {
+      "run_id": "primary-m7-v1-B01-P06-C4b1-A01",
+      "block": 1,
+      "config": "C4b1",
+      "csv": "results/cpu_full_t4_b1_20261202_120656_903551.csv",
+      "sha256": "14b18d1ca637cd92a99c2e4a65b45e50d6cdbcfaa267a36933ebfe7a1ae2c486"
+    },
+    {
+      "run_id": "primary-m7-v1-B01-P07-Wb1-A01",
+      "block": 1,
+      "config": "Wb1",
+      "csv": "results/gpu_full_wall_b1_20261202_120719_888205.csv",
+      "sha256": "7d80928b417cbf720ba1c22e82bebe96fa70ce772ade97224571c73e128f9244"
+    },
+    {
+      "run_id": "primary-m7-v1-B01-P08-C8b32-A01",
+      "block": 1,
+      "config": "C8b32",
+      "csv": "results/cpu_full_t8_b32_20261202_120847_828797.csv",
+      "sha256": "5a0dbca1a057a2dac34e89204f0109c9f0844bb002ecb8b55dec1529bcad3e66"
+    },
+    {
+      "run_id": "primary-m7-v1-B01-P09-Wb8-A01",
+      "block": 1,
+      "config": "Wb8",
+      "csv": "results/gpu_full_wall_b8_20261202_120911_395964.csv",
+      "sha256": "de56ebb67482f707eb3872459b0ac4d554006d7818888bfd3b3c81acc76007eb"
+    },
+    {
+      "run_id": "primary-m7-v1-B01-P10-C4b32-A01",
+      "block": 1,
+      "config": "C4b32",
+      "csv": "results/cpu_full_t4_b32_20261202_121054_316510.csv",
+      "sha256": "dd2df7bc82dc2ab7c0c52b7c1cccec4d11ff8308aa544f81e0f7874be949fdb1"
+    },
+    {
+      "run_id": "primary-m7-v1-B01-P11-Tb8-A01",
+      "block": 1,
+      "config": "Tb8",
+      "csv": "results/gpu_full_transfer_b8_20261202_121118_675480.csv",
+      "sha256": "edce962205e20c80ef9b85fd2af8aae071c1ff31cad2d227bf0e97ba0a67bcfb"
+    },
+    {
+      "run_id": "primary-m7-v1-B01-P12-C6b32-A01",
+      "block": 1,
+      "config": "C6b32",
+      "csv": "results/cpu_full_t6_b32_20261202_121253_812062.csv",
+      "sha256": "053eca78b9bf36f836144d534b3a94294553caad1765c0278fd154fb79829d0d"
+    },
+    {
+      "run_id": "primary-m7-v1-B01-P13-Tb1-A01",
+      "block": 1,
+      "config": "Tb1",
+      "csv": "results/gpu_full_transfer_b1_20261202_121316_709145.csv",
+      "sha256": "d4c62f489bd4b8783b168db25d74f3e1320730cd11bb5b1ee8f58ec8b2857173"
+    },
+    {
+      "run_id": "primary-m7-v1-B01-P14-C1b32-A01",
+      "block": 1,
+      "config": "C1b32",
+      "csv": "results/cpu_full_t1_b32_20261202_121701_834078.csv",
+      "sha256": "229af82609b26ad76e5ffc538a3baec38984c90d4e441a24f354261c6687172d"
+    },
+    {
+      "run_id": "primary-m7-v1-B01-P15-C12b1-A01",
+      "block": 1,
+      "config": "C12b1",
+      "csv": "results/cpu_full_t12_b1_20261202_121724_055659.csv",
+      "sha256": "86c1bfcc8229ec7af0d5a451d87ac65be5058948327cc4decf09194a7af14822"
+    },
+    {
+      "run_id": "primary-m7-v1-B01-P16-Tb32-A01",
+      "block": 1,
+      "config": "Tb32",
+      "csv": "results/gpu_full_transfer_b32_20261202_121750_733731.csv",
+      "sha256": "1c7b1d3dac86a5ef2bf8c2893c6586bf52d9b5c87bd25b7b465c3e6231f911b3"
+    },
+    {
+      "run_id": "primary-m7-v1-B01-P17-C6b8-A01",
+      "block": 1,
+      "config": "C6b8",
+      "csv": "results/cpu_full_t6_b8_20261202_121829_058241.csv",
+      "sha256": "407733ac9524f307f7b786dab872d1bbf6fbeb0dcef735ae1c7888d26ce27439"
+    },
+    {
+      "run_id": "primary-m7-v1-B01-P18-Wb32-A01",
+      "block": 1,
+      "config": "Wb32",
+      "csv": "results/gpu_full_wall_b32_20261202_121855_476624.csv",
+      "sha256": "49bcfe3b0d6b229b2f990a92c760fa2095beed3722f2b24984879e94842e67c6"
+    },
+    {
+      "run_id": "primary-m7-v1-B01-P19-C1b1-A01",
+      "block": 1,
+      "config": "C1b1",
+      "csv": "results/cpu_full_t1_b1_20261202_121920_971588.csv",
+      "sha256": "c547416c48f896f55ef4933ac36497aaa3a374fd36f2803a0a6e56c21d05cd18"
+    },
+    {
+      "run_id": "primary-m7-v1-B01-P20-C2b8-A01",
+      "block": 1,
+      "config": "C2b8",
+      "csv": "results/cpu_full_t2_b8_20261202_122006_903183.csv",
+      "sha256": "4386380ec970f0231958a00e804e654fdf534810bae9acf9e4c719b462ff1423"
+    },
+    {
+      "run_id": "primary-m7-v1-B01-P21-Eb32-A01",
+      "block": 1,
+      "config": "Eb32",
+      "csv": "results/gpu_full_compute_b32_20261202_122033_595890.csv",
+      "sha256": "cad49b44b202b870056db3ae0981fd454aeb7931db33a773b6f774167105262f"
+    },
+    {
+      "run_id": "primary-m7-v1-B01-P22-C6b1-A01",
+      "block": 1,
+      "config": "C6b1",
+      "csv": "results/cpu_full_t6_b1_20261202_122055_943780.csv",
+      "sha256": "5d60eae533ce55c5cb85d95d534109a929c4beea0c916102d5d0e469e91c13af"
+    },
+    {
+      "run_id": "primary-m7-v1-B01-P23-C4b8-A01",
+      "block": 1,
+      "config": "C4b8",
+      "csv": "results/cpu_full_t4_b8_20261202_122139_445335.csv",
+      "sha256": "a3531983a5218727384e7a6e838476aa3f5db2910f570f59fc2a3842d9a338e6"
+    },
+    {
+      "run_id": "primary-m7-v1-B01-P24-C12b8-A01",
+      "block": 1,
+      "config": "C12b8",
+      "csv": "results/cpu_full_t12_b8_20261202_122215_121603.csv",
+      "sha256": "f7cfe0f16e4961b1914aa7b438d5304efde1ba752e2114f4aff5f952b0efd1b0"
+    },
+    {
+      "run_id": "primary-m7-v1-B01-P25-C12b32-A01",
+      "block": 1,
+      "config": "C12b32",
+      "csv": "results/cpu_full_t12_b32_20261202_122341_653150.csv",
+      "sha256": "1add1bdf42b529d4f613312e285c43423d8173d19afe58d789382364a1e36cbd"
+    },
+    {
+      "run_id": "primary-m7-v1-B01-P26-C2b32-A01",
+      "block": 1,
+      "config": "C2b32",
+      "csv": "results/cpu_full_t2_b32_20261202_122601_285424.csv",
+      "sha256": "4de19aa382db659cc529a8cee070faa027ac4a864a10a03078f7c0e2899f8e88"
+    },
+    {
+      "run_id": "primary-m7-v1-B01-P27-Eb8-A01",
+      "block": 1,
+      "config": "Eb8",
+      "csv": "results/gpu_full_compute_b8_20261202_122624_484948.csv",
+      "sha256": "af541cd2b606d75a32d498fb154555c211d03c063866696e5adefef49862a297"
+    },
+    {
+      "run_id": "primary-m7-v1-B02-P01-C6b32-A01",
+      "block": 2,
+      "config": "C6b32",
+      "csv": "results/cpu_full_t6_b32_20261202_122803_570276.csv",
+      "sha256": "a0d84758db1cc7d2fc4044279ab7514a9e119464aec4e5ceafbc8affd2b4f4c2"
+    },
+    {
+      "run_id": "primary-m7-v1-B02-P02-C4b32-A01",
+      "block": 2,
+      "config": "C4b32",
+      "csv": "results/cpu_full_t4_b32_20261202_122950_385778.csv",
+      "sha256": "928a141c3b95a12f074f2ae20241ace911e5d6f0de441b49da815723db2f4f42"
+    },
+    {
+      "run_id": "primary-m7-v1-B02-P03-C1b32-A01",
+      "block": 2,
+      "config": "C1b32",
+      "csv": "results/cpu_full_t1_b32_20261202_123350_497953.csv",
+      "sha256": "03e39d1ae997cf8d3e49c49e7771622f4ed220d11bee2c0ab2be99edc2ecdc09"
+    },
+    {
+      "run_id": "primary-m7-v1-B02-P04-Tb1-A01",
+      "block": 2,
+      "config": "Tb1",
+      "csv": "results/gpu_full_transfer_b1_20261202_123411_664362.csv",
+      "sha256": "689ee634d2e9e90448efc9ff19b9b15445ce77f2c23dd4b9152cc2a3c3b12aca"
+    },
+    {
+      "run_id": "primary-m7-v1-B02-P05-C12b1-A01",
+      "block": 2,
+      "config": "C12b1",
+      "csv": "results/cpu_full_t12_b1_20261202_123436_165654.csv",
+      "sha256": "075b4252ba96785317133657ba46416459910e9371b5d70a5a24eb952c893ef8"
+    },
+    {
+      "run_id": "primary-m7-v1-B02-P06-C6b8-A01",
+      "block": 2,
+      "config": "C6b8",
+      "csv": "results/cpu_full_t6_b8_20261202_123518_384315.csv",
+      "sha256": "dc23db2ab22a9a2c37a3e4ebfb1518d9f008ee1a105de16ddd4d1d394826fa0b"
+    },
+    {
+      "run_id": "primary-m7-v1-B02-P07-Tb32-A01",
+      "block": 2,
+      "config": "Tb32",
+      "csv": "results/gpu_full_transfer_b32_20261202_123546_331190.csv",
+      "sha256": "0230f2dee91cee79aa11edd679acb025dc57f3a8ff2837a281623db42244990d"
+    },
+    {
+      "run_id": "primary-m7-v1-B02-P08-Wb32-A01",
+      "block": 2,
+      "config": "Wb32",
+      "csv": "results/gpu_full_wall_b32_20261202_123613_303497.csv",
+      "sha256": "8a53858b24b5b4668f7a9d3f21ff8308d28d861653b3ddd3330afeb596cbbd9c"
+    },
+    {
+      "run_id": "primary-m7-v1-B02-P09-Tb8-A01",
+      "block": 2,
+      "config": "Tb8",
+      "csv": "results/gpu_full_transfer_b8_20261202_123637_005636.csv",
+      "sha256": "19da0c6a0ef2f573479be08f542ec2f4ce0b845e0f08f5972f3adef6137ef22a"
+    },
+    {
+      "run_id": "primary-m7-v1-B02-P10-C6b1-A01",
+      "block": 2,
+      "config": "C6b1",
+      "csv": "results/cpu_full_t6_b1_20261202_123659_383983.csv",
+      "sha256": "0c2a13bfb2b230569e68410622d9ddf98f065932d9316dfc073a60be0d010ac8"
+    },
+    {
+      "run_id": "primary-m7-v1-B02-P11-C12b32-A01",
+      "block": 2,
+      "config": "C12b32",
+      "csv": "results/cpu_full_t12_b32_20261202_123825_672643.csv",
+      "sha256": "7ad93f80b881092d2804d0d019433df74825c27b4e43610d2708e615bdffc5b0"
+    },
+    {
+      "run_id": "primary-m7-v1-B02-P12-C2b8-A01",
+      "block": 2,
+      "config": "C2b8",
+      "csv": "results/cpu_full_t2_b8_20261202_123912_199094.csv",
+      "sha256": "86a40c6115177e01655c20e40fbbfef15496ddf3b8a7200e4efb6545d09d7c5c"
+    },
+    {
+      "run_id": "primary-m7-v1-B02-P13-C1b1-A01",
+      "block": 2,
+      "config": "C1b1",
+      "csv": "results/cpu_full_t1_b1_20261202_123937_052426.csv",
+      "sha256": "218450ae8d62a7282e26c4112f46f7e5ce3d29ea518a5b287acc926b444b33ec"
+    },
+    {
+      "run_id": "primary-m7-v1-B02-P14-Eb32-A01",
+      "block": 2,
+      "config": "Eb32",
+      "csv": "results/gpu_full_compute_b32_20261202_124003_422284.csv",
+      "sha256": "4ab862221f323ab17191e89e84e740e12ae5177f4e5b195f5033a50477c5abea"
+    },
+    {
+      "run_id": "primary-m7-v1-B02-P15-C12b8-A01",
+      "block": 2,
+      "config": "C12b8",
+      "csv": "results/cpu_full_t12_b8_20261202_124039_201935.csv",
+      "sha256": "9ad549e16473b144acdcee648926947eecbca9abc73f3fa93143ca17b5ba078f"
+    },
+    {
+      "run_id": "primary-m7-v1-B02-P16-C2b32-A01",
+      "block": 2,
+      "config": "C2b32",
+      "csv": "results/cpu_full_t2_b32_20261202_124251_919728.csv",
+      "sha256": "db101b4fa4b953853a41feea60174ff8a4c9637a1e6fdf79ea873cce2a0da90f"
+    },
+    {
+      "run_id": "primary-m7-v1-B02-P17-C4b8-A01",
+      "block": 2,
+      "config": "C4b8",
+      "csv": "results/cpu_full_t4_b8_20261202_124333_521922.csv",
+      "sha256": "5843c89b0b285b4ab63eaefc70100a2c131ddb6325883e1c6df2bf5e39898984"
+    },
+    {
+      "run_id": "primary-m7-v1-B02-P18-Eb8-A01",
+      "block": 2,
+      "config": "Eb8",
+      "csv": "results/gpu_full_compute_b8_20261202_124357_369406.csv",
+      "sha256": "27220a80cc6df017a93795309b2aa3e6c11a3cfb6172002618fd06a176bdc788"
+    },
+    {
+      "run_id": "primary-m7-v1-B02-P19-C2b1-A01",
+      "block": 2,
+      "config": "C2b1",
+      "csv": "results/cpu_full_t2_b1_20261202_124419_373318.csv",
+      "sha256": "237f07219baff925423d09768120cfb0d427ae9cf624a555b949df40e483e102"
+    },
+    {
+      "run_id": "primary-m7-v1-B02-P20-C8b32-A01",
+      "block": 2,
+      "config": "C8b32",
+      "csv": "results/cpu_full_t8_b32_20261202_124544_360678.csv",
+      "sha256": "d823148292bba1f26f1871475dc9a726d7bb4bb4523c3d67aa1c0c4586add8c2"
+    },
+    {
+      "run_id": "primary-m7-v1-B02-P21-C8b1-A01",
+      "block": 2,
+      "config": "C8b1",
+      "csv": "results/cpu_full_t8_b1_20261202_124605_466645.csv",
+      "sha256": "1d595d084072f3fbb1080a3857b9b7f06dea9d785c8800c017b974a6c8baaff0"
+    },
+    {
+      "run_id": "primary-m7-v1-B02-P22-C8b8-A01",
+      "block": 2,
+      "config": "C8b8",
+      "csv": "results/cpu_full_t8_b8_20261202_124641_871628.csv",
+      "sha256": "c29bd14972bd7cad6bbf29dbfe4534a05b64640e8aaea1c3284c56bcf42435b4"
+    },
+    {
+      "run_id": "primary-m7-v1-B02-P23-C1b8-A01",
+      "block": 2,
+      "config": "C1b8",
+      "csv": "results/cpu_full_t1_b8_20261202_124747_261667.csv",
+      "sha256": "7f683b00d88881f1c5ab308e334b8e33189813dfe43d3e95d1082a70cc4fc17f"
+    },
+    {
+      "run_id": "primary-m7-v1-B02-P24-Wb8-A01",
+      "block": 2,
+      "config": "Wb8",
+      "csv": "results/gpu_full_wall_b8_20261202_124809_608368.csv",
+      "sha256": "0ed22e86430ed09d83e324fcdd07f8504a4eee260963c5858b3759f2529bb1df"
+    },
+    {
+      "run_id": "primary-m7-v1-B02-P25-Wb1-A01",
+      "block": 2,
+      "config": "Wb1",
+      "csv": "results/gpu_full_wall_b1_20261202_124830_749513.csv",
+      "sha256": "7d4e5707162dac1e508a24f301f144ffede52e33e3f8e7d605bdd723d1a08d4f"
+    },
+    {
+      "run_id": "primary-m7-v1-B02-P26-Eb1-A01",
+      "block": 2,
+      "config": "Eb1",
+      "csv": "results/gpu_full_compute_b1_20261202_124851_521887.csv",
+      "sha256": "eaddb0e96e19a3e4e7c5fe56c910d7486a7c9ef383e387c5717d94d5b82813dc"
+    },
+    {
+      "run_id": "primary-m7-v1-B02-P27-C4b1-A01",
+      "block": 2,
+      "config": "C4b1",
+      "csv": "results/cpu_full_t4_b1_20261202_124912_737061.csv",
+      "sha256": "deffe41abd9661a837bdf30615193f16b635b59d1bce77ee3149c302b4e7d313"
+    },
+    {
+      "run_id": "primary-m7-v1-B03-P01-C12b8-A01",
+      "block": 3,
+      "config": "C12b8",
+      "csv": "results/cpu_full_t12_b8_20261202_124952_131535.csv",
+      "sha256": "95ff2a2d411ef65e29219e1dcaaeb13f6042153a81a6793cd424a85875080613"
+    },
+    {
+      "run_id": "primary-m7-v1-B03-P02-C6b1-A01",
+      "block": 3,
+      "config": "C6b1",
+      "csv": "results/cpu_full_t6_b1_20261202_125014_490154.csv",
+      "sha256": "1ef31a33462a38e8f94fa05836f00068f984f28c347f3126c866ab6f26dd1e92"
+    },
+    {
+      "run_id": "primary-m7-v1-B03-P03-C4b8-A01",
+      "block": 3,
+      "config": "C4b8",
+      "csv": "results/cpu_full_t4_b8_20261202_125056_124541.csv",
+      "sha256": "5c826dbfd0bd625e7433ab738f2e05d8e94158941ebccbaa6060bd90b0b67d33"
+    },
+    {
+      "run_id": "primary-m7-v1-B03-P04-Eb32-A01",
+      "block": 3,
+      "config": "Eb32",
+      "csv": "results/gpu_full_compute_b32_20261202_125123_054112.csv",
+      "sha256": "48c22c8e53105e7793d320cb9c9ef3380d2e6401ffd966db8055d489f150897f"
+    },
+    {
+      "run_id": "primary-m7-v1-B03-P05-Eb8-A01",
+      "block": 3,
+      "config": "Eb8",
+      "csv": "results/gpu_full_compute_b8_20261202_125144_917603.csv",
+      "sha256": "a0047727d0007fe33cb186e6030772bba54253e172ea4e2dfe93931b543411e7"
+    },
+    {
+      "run_id": "primary-m7-v1-B03-P06-C2b8-A01",
+      "block": 3,
+      "config": "C2b8",
+      "csv": "results/cpu_full_t2_b8_20261202_125231_730079.csv",
+      "sha256": "4afb7b5e7e63fc75ec669034c83ce40318376641848ea4874f985d1994a28558"
+    },
+    {
+      "run_id": "primary-m7-v1-B03-P07-C12b32-A01",
+      "block": 3,
+      "config": "C12b32",
+      "csv": "results/cpu_full_t12_b32_20261202_125356_134051.csv",
+      "sha256": "e245ca5f7f8845f2b9917fbcc6170fe8f9f9a90d212454bc44ee880b29abf0d6"
+    },
+    {
+      "run_id": "primary-m7-v1-B03-P08-C1b1-A01",
+      "block": 3,
+      "config": "C1b1",
+      "csv": "results/cpu_full_t1_b1_20261202_125423_597980.csv",
+      "sha256": "42eb8e3ef77e4d4c2ee535542535982b5c3824dcadec09b3b93c922c949c2248"
+    },
+    {
+      "run_id": "primary-m7-v1-B03-P09-C2b32-A01",
+      "block": 3,
+      "config": "C2b32",
+      "csv": "results/cpu_full_t2_b32_20261202_125647_862761.csv",
+      "sha256": "1920df9f125fc61dcf869f9473874585e6094633c1a41c19137cb3ec7e7b2940"
+    },
+    {
+      "run_id": "primary-m7-v1-B03-P10-C4b1-A01",
+      "block": 3,
+      "config": "C4b1",
+      "csv": "results/cpu_full_t4_b1_20261202_125712_019397.csv",
+      "sha256": "901c839e66b57ac73e6716313651c85d461d7913e5fc6ab0fcce8c1f9371a75e"
+    },
+    {
+      "run_id": "primary-m7-v1-B03-P11-C2b1-A01",
+      "block": 3,
+      "config": "C2b1",
+      "csv": "results/cpu_full_t2_b1_20261202_125738_892039.csv",
+      "sha256": "2d9f1f52854bbee8f146f8e286d2a0422b3fcff3d8d6850fb47000c580155bcf"
+    },
+    {
+      "run_id": "primary-m7-v1-B03-P12-C8b1-A01",
+      "block": 3,
+      "config": "C8b1",
+      "csv": "results/cpu_full_t8_b1_20261202_125801_184064.csv",
+      "sha256": "59b0e477effe49aaa8ba379b634b910a46a1876f87fd508dafc163a71b623586"
+    },
+    {
+      "run_id": "primary-m7-v1-B03-P13-C8b8-A01",
+      "block": 3,
+      "config": "C8b8",
+      "csv": "results/cpu_full_t8_b8_20261202_125836_690915.csv",
+      "sha256": "f773632538f1d103ed9f28ef25a87b395dfd16b0f2f0d91031624f9dafdb0de0"
+    },
+    {
+      "run_id": "primary-m7-v1-B03-P14-Eb1-A01",
+      "block": 3,
+      "config": "Eb1",
+      "csv": "results/gpu_full_compute_b1_20261202_125859_386571.csv",
+      "sha256": "4cd60e6df4e84ba75db9fcd999a453c906d5a3921824327f2a918d6598a62c3a"
+    },
+    {
+      "run_id": "primary-m7-v1-B03-P15-C8b32-A01",
+      "block": 3,
+      "config": "C8b32",
+      "csv": "results/cpu_full_t8_b32_20261202_130024_186546.csv",
+      "sha256": "acf64ef1c23e41f42a9a37ee804e5ffef5eca552adda1280904afa780335622b"
+    },
+    {
+      "run_id": "primary-m7-v1-B03-P16-Wb1-A01",
+      "block": 3,
+      "config": "Wb1",
+      "csv": "results/gpu_full_wall_b1_20261202_130046_840289.csv",
+      "sha256": "081abad44d23c69b772cc989ab124d4d5157760c4f35ad01bbc52be00323b445"
+    },
+    {
+      "run_id": "primary-m7-v1-B03-P17-C1b8-A01",
+      "block": 3,
+      "config": "C1b8",
+      "csv": "results/cpu_full_t1_b8_20261202_130153_600359.csv",
+      "sha256": "38cf7487ff94d73a4dee9e5012f3a4ab35fa8cb5ca7a3effdc13567b5ece3ce8"
+    },
+    {
+      "run_id": "primary-m7-v1-B03-P18-Wb8-A01",
+      "block": 3,
+      "config": "Wb8",
+      "csv": "results/gpu_full_wall_b8_20261202_130216_555922.csv",
+      "sha256": "d60f3f2f54a31ac89019413def7a60ba7d0413746588a4b96e3276f2c8b98d6a"
+    },
+    {
+      "run_id": "primary-m7-v1-B03-P19-C12b1-A01",
+      "block": 3,
+      "config": "C12b1",
+      "csv": "results/cpu_full_t12_b1_20261202_130237_820350.csv",
+      "sha256": "c11d99ed49d3f3637ca4c1c95e86ee8029ebc360ed8b26d435ffb773973e23a7"
+    },
+    {
+      "run_id": "primary-m7-v1-B03-P20-C4b32-A01",
+      "block": 3,
+      "config": "C4b32",
+      "csv": "results/cpu_full_t4_b32_20261202_130428_221873.csv",
+      "sha256": "ddcb8d56971d003751fb2d4d535987af819e1b4a6dd393a8e5f5e890ec7f2e90"
+    },
+    {
+      "run_id": "primary-m7-v1-B03-P21-C6b32-A01",
+      "block": 3,
+      "config": "C6b32",
+      "csv": "results/cpu_full_t6_b32_20261202_130602_714792.csv",
+      "sha256": "5391ea1ee7faa1658923db69da29e3a32f8f22a108211efad6be7047676a73a0"
+    },
+    {
+      "run_id": "primary-m7-v1-B03-P22-Wb32-A01",
+      "block": 3,
+      "config": "Wb32",
+      "csv": "results/gpu_full_wall_b32_20261202_130628_573713.csv",
+      "sha256": "de926a8854cbdbb34405a2e45b39c63cd563a1ae3fee43869ef4b08cb26826c2"
+    },
+    {
+      "run_id": "primary-m7-v1-B03-P23-Tb32-A01",
+      "block": 3,
+      "config": "Tb32",
+      "csv": "results/gpu_full_transfer_b32_20261202_130656_217839.csv",
+      "sha256": "16a9a5cfa7e8636d8fbe99842b2cd47ccc201ecf9458256af71344395216c580"
+    },
+    {
+      "run_id": "primary-m7-v1-B03-P24-C1b32-A01",
+      "block": 3,
+      "config": "C1b32",
+      "csv": "results/cpu_full_t1_b32_20261202_131100_321217.csv",
+      "sha256": "377bd8a50d1ae6d5a58e26ca85be60fe1951a66df03c54e87eaffd9f3f9679cf"
+    },
+    {
+      "run_id": "primary-m7-v1-B03-P25-Tb8-A01",
+      "block": 3,
+      "config": "Tb8",
+      "csv": "results/gpu_full_transfer_b8_20261202_131125_619042.csv",
+      "sha256": "cc5fc7d5cfe9a67288e3d8f21bbe96332cec1a93b0cf7b39ab5627d42d4f86a7"
+    },
+    {
+      "run_id": "primary-m7-v1-B03-P26-C6b8-A01",
+      "block": 3,
+      "config": "C6b8",
+      "csv": "results/cpu_full_t6_b8_20261202_131203_993389.csv",
+      "sha256": "e9d21c095d6e324baf9fcfbc9a0fc4e6335a20e8cc7df2c4b6633aa20e629277"
+    },
+    {
+      "run_id": "primary-m7-v1-B03-P27-Tb1-A01",
+      "block": 3,
+      "config": "Tb1",
+      "csv": "results/gpu_full_transfer_b1_20261202_131227_260023.csv",
+      "sha256": "9ea4c6e107da38fa0638608166b69bbbf2e02879c7ea2ac6cdc5fca0fe66a7b5"
+    }
+  ]
+}

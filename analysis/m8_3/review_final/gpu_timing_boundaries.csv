@@ -1,0 +1,37 @@
+panel,series,x,y
+Batch 1,Blok 1,1,4.14247648
+Batch 1,Blok 1,2,3.9905280000000003
+Batch 1,Blok 1,3,4.05668
+Batch 1,Blok 2,1,3.472344
+Batch 1,Blok 2,2,3.76707
+Batch 1,Blok 2,3,5.124466
+Batch 1,Blok 3,1,4.06905376
+Batch 1,Blok 3,2,3.832235
+Batch 1,Blok 3,3,4.456848
+Batch 1,Mean tiga run,1,3.8946247466666666
+Batch 1,Mean tiga run,2,3.863277666666667
+Batch 1,Mean tiga run,3,4.545998
+Batch 8,Blok 1,1,12.139958080000001
+Batch 8,Blok 1,2,12.270477999999999
+Batch 8,Blok 1,3,13.066594
+Batch 8,Blok 2,1,12.12850112
+Batch 8,Blok 2,2,12.252614
+Batch 8,Blok 2,3,13.103805
+Batch 8,Blok 3,1,12.12659232
+Batch 8,Blok 3,2,12.129834
+Batch 8,Blok 3,3,13.05014
+Batch 8,Mean tiga run,1,12.13168384
+Batch 8,Mean tiga run,2,12.217642
+Batch 8,Mean tiga run,3,13.073513
+Batch 32,Blok 1,1,38.772632109999996
+Batch 32,Blok 1,2,39.425752
+Batch 32,Blok 1,3,41.437689999999996
+Batch 32,Blok 2,1,39.16693621
+Batch 32,Blok 2,2,39.549170000000004
+Batch 32,Blok 2,3,42.261609
+Batch 32,Blok 3,1,39.49167382
+Batch 32,Blok 3,2,39.551939000000004
+Batch 32,Blok 3,3,42.409420000000004
+Batch 32,Mean tiga run,1,39.14374738
+Batch 32,Mean tiga run,2,39.50895366666667
+Batch 32,Mean tiga run,3,42.03623966666667

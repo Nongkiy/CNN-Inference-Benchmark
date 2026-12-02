@@ -1,0 +1,1444 @@
+panel,series,x,y
+Batch 1 / fit,primary,1.0,1.0
+Batch 1 / fit,primary,1.05,1.0270475431705537
+Batch 1 / fit,primary,1.1,1.0529378914197238
+Batch 1 / fit,primary,1.15,1.0777437530622875
+Batch 1 / fit,primary,1.2,1.1015318702032095
+Batch 1 / fit,primary,1.25,1.1243636183960493
+Batch 1 / fit,primary,1.3,1.1462955354012392
+Batch 1 / fit,primary,1.35,1.1673797886351862
+Batch 1 / fit,primary,1.4,1.187664589446518
+Batch 1 / fit,primary,1.45,1.2071945611447332
+Batch 1 / fit,primary,1.5,1.2260110666945379
+Batch 1 / fit,primary,1.55,1.2441525011405674
+Batch 1 / fit,primary,1.6,1.2616545531131793
+Batch 1 / fit,primary,1.65,1.2785504391632763
+Batch 1 / fit,primary,1.7,1.2948711141637357
+Batch 1 / fit,primary,1.75,1.3106454605815034
+Batch 1 / fit,primary,1.8,1.3259004590551484
+Batch 1 / fit,primary,1.85,1.3406613423972005
+Batch 1 / fit,primary,1.9,1.3549517348704003
+Batch 1 / fit,primary,1.95,1.3687937783549275
+Batch 1 / fit,primary,2.0,1.382208246823862
+Batch 1 / fit,primary,2.05,1.3952146503717042
+Batch 1 / fit,primary,2.1,1.407831329891555
+Batch 1 / fit,primary,2.15,1.4200755433671983
+Batch 1 / fit,primary,2.2,1.43196354463388
+Batch 1 / fit,primary,2.25,1.4435106553636514
+Batch 1 / fit,primary,2.3,1.4547313309456644
+Batch 1 / fit,primary,2.35,1.4656392208570637
+Batch 1 / fit,primary,2.4,1.476247224054613
+Batch 1 / fit,primary,2.45,1.486567539859684
+Batch 1 / fit,primary,2.5,1.4966117147586537
+Batch 1 / fit,primary,2.55,1.5063906854961793
+Batch 1 / fit,primary,2.6,1.5159148187994758
+Batch 1 / fit,primary,2.65,1.525193948036923
+Batch 1 / fit,primary,2.7,1.5342374070835239
+Batch 1 / fit,primary,2.75,1.5430540616383837
+Batch 1 / fit,primary,2.8,1.551652338215102
+Batch 1 / fit,primary,2.85,1.5600402510043438
+Batch 1 / fit,primary,2.9,1.5682254267885944
+Batch 1 / fit,primary,2.95,1.5762151280719066
+Batch 1 / fit,primary,3.0,1.584016274572082
+Batch 1 / fit,primary,3.05,1.5916354632089682
+Batch 1 / fit,primary,3.1,1.5990789867102275
+Batch 1 / fit,primary,3.15,1.6063528509448692
+Batch 1 / fit,primary,3.2,1.6134627910848969
+Batch 1 / fit,primary,3.25,1.620414286686467
+Batch 1 / fit,primary,3.3,1.6272125757739149
+Batch 1 / fit,primary,3.35,1.6338626680027197
+Batch 1 / fit,primary,3.4,1.6403693569709268
+Batch 1 / fit,primary,3.45,1.6467372317426123
+Batch 1 / fit,primary,3.5,1.6529706876416037
+Batch 1 / fit,primary,3.55,1.6590739363688094
+Batch 1 / fit,primary,3.6,1.6650510154920952
+Batch 1 / fit,primary,3.65,1.6709057973536423
+Batch 1 / fit,primary,3.7,1.6766419974360824
+Batch 1 / fit,primary,3.75,1.6822631822253868
+Batch 1 / fit,primary,3.8,1.6877727766054835
+Batch 1 / fit,primary,3.85,1.6931740708168106
+Batch 1 / fit,primary,3.9,1.6984702270085181
+Batch 1 / fit,primary,3.95,1.7036642854117392
+Batch 1 / fit,primary,4.0,1.7087591701592426
+Batch 1 / fit,primary,4.05,1.7137576947748914
+Batch 1 / fit,primary,4.1,1.718662567354543
+Batch 1 / fit,primary,4.15,1.7234763954584496
+Batch 1 / fit,primary,4.2,1.7282016907337223
+Batch 1 / fit,primary,4.25,1.7328408732840828
+Batch 1 / fit,primary,4.3,1.7373962758028656
+Batch 1 / fit,primary,4.35,1.741870147484116
+Batch 1 / fit,primary,4.4,1.746264657725545
+Batch 1 / fit,primary,4.45,1.7505818996361608
+Batch 1 / fit,primary,4.5,1.7548238933604945
+Batch 1 / fit,primary,4.55,1.758992589230495
+Batch 1 / fit,primary,4.6,1.7630898707554512
+Batch 1 / fit,primary,4.65,1.7671175574595477
+Batch 1 / fit,primary,4.7,1.7710774075760487
+Batch 1 / fit,primary,4.75,1.7749711206064887
+Batch 1 / fit,primary,4.8,1.7788003397526924
+Batch 1 / fit,primary,4.85,1.7825666542289411
+Batch 1 / fit,primary,4.9,1.7862716014611162
+Batch 1 / fit,primary,4.95,1.7899166691792139
+Batch 1 / fit,primary,5.0,1.7935032974092175
+Batch 1 / fit,primary,5.05,1.797032880369926
+Batch 1 / fit,primary,5.1,1.800506768279991
+Batch 1 / fit,primary,5.15,1.8039262690800777
+Batch 1 / fit,primary,5.2,1.807292650074773
+Batch 1 / fit,primary,5.25,1.81060713949856
+Batch 1 / fit,primary,5.3,1.8138709280099334
+Batch 1 / fit,primary,5.35,1.8170851701174677
+Batch 1 / fit,primary,5.4,1.8202509855414304
+Batch 1 / fit,primary,5.45,1.82336946051431
+Batch 1 / fit,primary,5.5,1.826441649023436
+Batch 1 / fit,primary,5.55,1.8294685739986756
+Batch 1 / fit,primary,5.6,1.8324512284480137
+Batch 1 / fit,primary,5.65,1.8353905765436773
+Batch 1 / fit,primary,5.7,1.8382875546612802
+Batch 1 / fit,primary,5.75,1.841143072374365
+Batch 1 / fit,primary,5.8,1.843958013406536
+Batch 1 / fit,primary,5.85,1.846733236543297
+Batch 1 / fit,primary,5.9,1.8494695765055595
+Batch 1 / fit,primary,5.95,1.8521678447866916
+Batch 1 / fit,primary,6.0,1.8548288304548683
+Batch 1 / fit,Primer di luar fit,6.0,1.8548288304548683
+Batch 1 / fit,Primer di luar fit,6.05,1.8574533009223921
+Batch 1 / fit,Primer di luar fit,6.1,1.8600420026835596
+Batch 1 / fit,Primer di luar fit,6.15,1.8625956620225612
+Batch 1 / fit,Primer di luar fit,6.2,1.8651149856928275
+Batch 1 / fit,Primer di luar fit,6.25,1.8676006615691554
+Batch 1 / fit,Primer di luar fit,6.3,1.8700533592738806
+Batch 1 / fit,Primer di luar fit,6.35,1.8724737307782866
+Batch 1 / fit,Primer di luar fit,6.4,1.8748624109803953
+Batch 1 / fit,Primer di luar fit,6.45,1.8772200182602055
+Batch 1 / fit,Primer di luar fit,6.5,1.8795471550134049
+Batch 1 / fit,Primer di luar fit,6.55,1.881844408164521
+Batch 1 / fit,Primer di luar fit,6.6,1.884112349660428
+Batch 1 / fit,Primer di luar fit,6.65,1.8863515369450872
+Batch 1 / fit,Primer di luar fit,6.7,1.8885625134163373
+Batch 1 / fit,Primer di luar fit,6.75,1.8907458088655344
+Batch 1 / fit,Primer di luar fit,6.8,1.8929019399007772
+Batch 1 / fit,Primer di luar fit,6.85,1.8950314103544375
+Batch 1 / fit,Primer di luar fit,6.9,1.8971347116756607
+Batch 1 / fit,Primer di luar fit,6.95,1.8992123233084885
+Batch 1 / fit,Primer di luar fit,7.0,1.9012647130562095
+Batch 1 / fit,Primer di luar fit,7.05,1.9032923374325197
+Batch 1 / fit,Primer di luar fit,7.1,1.9052956420000462
+Batch 1 / fit,Primer di luar fit,7.15,1.9072750616967669
+Batch 1 / fit,Primer di luar fit,7.2,1.9092310211508188
+Batch 1 / fit,Primer di luar fit,7.25,1.9111639349841802
+Batch 1 / fit,Primer di luar fit,7.3,1.9130742081056864
+Batch 1 / fit,Primer di luar fit,7.35,1.9149622359938003
+Batch 1 / fit,Primer di luar fit,7.4,1.916828404969569
+Batch 1 / fit,Primer di luar fit,7.45,1.9186730924601503
+Batch 1 / fit,Primer di luar fit,7.5,1.9204966672532924
+Batch 1 / fit,Primer di luar fit,7.55,1.9222994897431256
+Batch 1 / fit,Primer di luar fit,7.6,1.9240819121676094
+Batch 1 / fit,Primer di luar fit,7.65,1.9258442788379657
+Batch 1 / fit,Primer di luar fit,7.7,1.9275869263604084
+Batch 1 / fit,Primer di luar fit,7.75,1.9293101838504745
+Batch 1 / fit,Primer di luar fit,7.8,1.931014373140238
+Batch 1 / fit,Primer di luar fit,7.85,1.9326998089786835
+Batch 1 / fit,Primer di luar fit,7.9,1.9343667992255025
+Batch 1 / fit,Primer di luar fit,7.95,1.9360156450385602
+Batch 1 / fit,Primer di luar fit,8.0,1.9376466410552722
+Batch 1 / fit,Primer di luar fit,8.05,1.9392600755681286
+Batch 1 / fit,Primer di luar fit,8.1,1.9408562306945703
+Batch 1 / fit,Primer di luar fit,8.15,1.942435382541443
+Batch 1 / fit,Primer di luar fit,8.2,1.9439978013642203
+Batch 1 / fit,Primer di luar fit,8.25,1.9455437517211922
+Batch 1 / fit,Primer di luar fit,8.3,1.9470734926228053
+Batch 1 / fit,Primer di luar fit,8.35,1.9485872776763278
+Batch 1 / fit,Primer di luar fit,8.4,1.9500853552260122
+Batch 1 / fit,Primer di luar fit,8.45,1.9515679684889173
+Batch 1 / fit,Primer di luar fit,8.5,1.9530353556865472
+Batch 1 / fit,Primer di luar fit,8.55,1.95448775017245
+Batch 1 / fit,Primer di luar fit,8.6,1.9559253805559338
+Batch 1 / fit,Primer di luar fit,8.65,1.9573484708220208
+Batch 1 / fit,Primer di luar fit,8.7,1.9587572404477847
+Batch 1 / fit,Primer di luar fit,8.75,1.960151904515192
+Batch 1 / fit,Primer di luar fit,8.8,1.9615326738205716
+Batch 1 / fit,Primer di luar fit,8.85,1.9628997549808265
+Batch 1 / fit,Primer di luar fit,8.9,1.964253350536507
+Batch 1 / fit,Primer di luar fit,8.95,1.9655936590518412
+Batch 1 / fit,Primer di luar fit,9.0,1.966920875211842
+Batch 1 / fit,Primer di luar fit,9.05,1.9682351899165773
+Batch 1 / fit,Primer di luar fit,9.1,1.9695367903727061
+Batch 1 / fit,Primer di luar fit,9.15,1.97082586018237
+Batch 1 / fit,Primer di luar fit,9.2,1.9721025794295308
+Batch 1 / fit,Primer di luar fit,9.25,1.9733671247638385
+Batch 1 / fit,Primer di luar fit,9.3,1.9746196694821085
+Batch 1 / fit,Primer di luar fit,9.35,1.9758603836074966
+Batch 1 / fit,Primer di luar fit,9.4,1.9770894339664316
+Batch 1 / fit,Primer di luar fit,9.45,1.9783069842633996
+Batch 1 / fit,Primer di luar fit,9.5,1.979513195153627
+Batch 1 / fit,Primer di luar fit,9.55,1.980708224313753
+Batch 1 / fit,Primer di luar fit,9.6,1.9818922265105379
+Batch 1 / fit,Primer di luar fit,9.65,1.9830653536676828
+Batch 1 / fit,Primer di luar fit,9.7,1.9842277549308125
+Batch 1 / fit,Primer di luar fit,9.75,1.9853795767306894
+Batch 1 / fit,Primer di luar fit,9.8,1.986520962844704
+Batch 1 / fit,Primer di luar fit,9.85,1.9876520544567038
+Batch 1 / fit,Primer di luar fit,9.9,1.9887729902152123
+Batch 1 / fit,Primer di luar fit,9.95,1.9898839062900828
+Batch 1 / fit,Primer di luar fit,10.0,1.9909849364276444
+Batch 1 / fit,Primer di luar fit,10.05,1.9920762120043787
+Batch 1 / fit,Primer di luar fit,10.1,1.9931578620791768
+Batch 1 / fit,Primer di luar fit,10.15,1.994230013444221
+Batch 1 / fit,Primer di luar fit,10.2,1.9952927906745317
+Batch 1 / fit,Primer di luar fit,10.25,1.9963463161762176
+Batch 1 / fit,Primer di luar fit,10.3,1.9973907102334758
+Batch 1 / fit,Primer di luar fit,10.35,1.9984260910543712
+Batch 1 / fit,Primer di luar fit,10.4,1.9994525748154377
+Batch 1 / fit,Primer di luar fit,10.45,2.000470275705133
+Batch 1 / fit,Primer di luar fit,10.5,2.001479305966185
+Batch 1 / fit,Primer di luar fit,10.55,2.0024797759368593
+Batch 1 / fit,Primer di luar fit,10.6,2.0034717940911793
+Batch 1 / fit,Primer di luar fit,10.65,2.004455467078134
+Batch 1 / fit,Primer di luar fit,10.7,2.005430899759898
+Batch 1 / fit,Primer di luar fit,10.75,2.0063981952490977
+Batch 1 / fit,Primer di luar fit,10.8,2.007357454945146
+Batch 1 / fit,Primer di luar fit,10.85,2.008308778569675
+Batch 1 / fit,Primer di luar fit,10.9,2.009252264201098
+Batch 1 / fit,Primer di luar fit,10.95,2.010188008308314
+Batch 1 / fit,Primer di luar fit,11.0,2.01111610578359
+Batch 1 / fit,Primer di luar fit,11.05,2.012036649974638
+Batch 1 / fit,Primer di luar fit,11.1,2.0129497327159154
+Batch 1 / fit,Primer di luar fit,11.15,2.0138554443591654
+Batch 1 / fit,Primer di luar fit,11.2,2.014753873803219
+Batch 1 / fit,Primer di luar fit,11.25,2.015645108523082
+Batch 1 / fit,Primer di luar fit,11.3,2.0165292345983308
+Batch 1 / fit,Primer di luar fit,11.35,2.017406336740823
+Batch 1 / fit,Primer di luar fit,11.4,2.018276498321757
+Batch 1 / fit,Primer di luar fit,11.45,2.0191398013980875
+Batch 1 / fit,Primer di luar fit,11.5,2.019996326738324
+Batch 1 / fit,Primer di luar fit,11.55,2.0208461538477147
+Batch 1 / fit,Primer di luar fit,11.6,2.0216893609928546
+Batch 1 / fit,Primer di luar fit,11.65,2.022526025225709
+Batch 1 / fit,Primer di luar fit,11.7,2.0233562224070876
+Batch 1 / fit,Primer di luar fit,11.75,2.0241800272295722
+Batch 1 / fit,Primer di luar fit,11.8,2.024997513239919
+Batch 1 / fit,Primer di luar fit,11.85,2.025808752860947
+Batch 1 / fit,Primer di luar fit,11.9,2.0266138174129242
+Batch 1 / fit,Primer di luar fit,11.95,2.0274127771344723
+Batch 1 / fit,Primer di luar fit,12.0,2.0282057012029933
+Batch 1 / fit,sensitivity,1.0,1.0
+Batch 1 / fit,sensitivity,1.05,1.0276525100513776
+Batch 1 / fit,sensitivity,1.1,1.0541524754356213
+Batch 1 / fit,sensitivity,1.15,1.0795704815144176
+Batch 1 / fit,sensitivity,1.2,1.1039714651420653
+Batch 1 / fit,sensitivity,1.25,1.127415268602084
+Batch 1 / fit,sensitivity,1.3,1.1499571296097937
+Batch 1 / fit,sensitivity,1.35,1.1716481158273482
+Batch 1 / fit,sensitivity,1.4,1.192535511086034
+Batch 1 / fit,sensitivity,1.45,1.2126631594638424
+Batch 1 / fit,sensitivity,1.5,1.2320717724878034
+Batch 1 / fit,sensitivity,1.55,1.250799203990802
+Batch 1 / fit,sensitivity,1.6,1.2688806965276445
+Batch 1 / fit,sensitivity,1.65,1.2863491027255514
+Batch 1 / fit,sensitivity,1.7,1.3032350844941192
+Batch 1 / fit,sensitivity,1.75,1.3195672926360855
+Batch 1 / fit,sensitivity,1.8,1.3353725290722422
+Batch 1 / fit,sensitivity,1.85,1.3506758936127083
+Batch 1 / fit,sensitivity,1.9,1.3655009169652081
+Batch 1 / fit,sensitivity,1.95,1.3798696814628484
+Batch 1 / fit,sensitivity,2.0,1.3938029308141735
+Batch 1 / fit,sensitivity,2.05,1.4073201700226816
+Batch 1 / fit,sensitivity,2.1,1.42043975648798
+Batch 1 / fit,sensitivity,2.15,1.433178983183399
+Batch 1 / fit,sensitivity,2.2,1.445554154702581
+Batch 1 / fit,sensitivity,2.25,1.457580656878252
+Batch 1 / fit,sensitivity,2.3,1.4692730205982316
+Batch 1 / fit,sensitivity,2.35,1.4806449803752249
+Batch 1 / fit,sensitivity,2.4,1.4917095281667563
+Batch 1 / fit,sensitivity,2.45,1.5024789628886581
+Batch 1 / fit,sensitivity,2.5,1.5129649360188324
+Batch 1 / fit,sensitivity,2.55,1.5231784936467905
+Batch 1 / fit,sensitivity,2.6,1.5331301152879928
+Batch 1 / fit,sensitivity,2.65,1.5428297497497123
+Batch 1 / fit,sensitivity,2.7,1.5522868483064574
+Batch 1 / fit,sensitivity,2.75,1.5615103954175042
+Batch 1 / fit,sensitivity,2.8,1.570508937196401
+Batch 1 / fit,sensitivity,2.85,1.579290607822062
+Batch 1 / fit,sensitivity,2.9,1.587863154063026
+Batch 1 / fit,sensitivity,2.95,1.5962339580702847
+Batch 1 / fit,sensitivity,3.0,1.6044100585796413
+Batch 1 / fit,sensitivity,3.05,1.6123981706515857
+Batch 1 / fit,sensitivity,3.1,1.6202047040650438
+Batch 1 / fit,sensitivity,3.15,1.6278357804708896
+Batch 1 / fit,sensitivity,3.2,1.635297249401704
+Batch 1 / fit,sensitivity,3.25,1.642594703225768
+Batch 1 / fit,sensitivity,3.3,1.6497334911256434
+Batch 1 / fit,sensitivity,3.35,1.6567187321747616
+Batch 1 / fit,sensitivity,3.4,1.663555327579207
+Batch 1 / fit,sensitivity,3.45,1.670247972146212
+Batch 1 / fit,sensitivity,3.5,1.6768011650357608
+Batch 1 / fit,sensitivity,3.55,1.6832192198470455
+Batch 1 / fit,sensitivity,3.6,1.6895062740872886
+Batch 1 / fit,sensitivity,3.65,1.6956662980666106
+Batch 1 / fit,sensitivity,3.7,1.701703103259128
+Batch 1 / fit,sensitivity,3.75,1.7076203501672806
+Batch 1 / fit,sensitivity,3.8,1.7134215557234778
+Batch 1 / fit,sensitivity,3.85,1.719110100260527
+Batch 1 / fit,sensitivity,3.9,1.7246892340798585
+Batch 1 / fit,sensitivity,3.95,1.7301620836443727
+Batch 1 / fit,sensitivity,4.0,1.7355316574206996
+Batch 1 / fit,sensitivity,4.05,1.7408008513938067
+Batch 1 / fit,sensitivity,4.1,1.7459724542752029
+Batch 1 / fit,sensitivity,4.15,1.7510491524244083
+Batch 1 / fit,sensitivity,4.2,1.7560335345019464
+Batch 1 / fit,sensitivity,4.25,1.760928095870788
+Batch 1 / fit,sensitivity,4.3,1.7657352427619752
+Batch 1 / fit,sensitivity,4.35,1.7704572962190286
+Batch 1 / fit,sensitivity,4.4,1.7750964958347297
+Batch 1 / fit,sensitivity,4.45,1.7796550032929157
+Batch 1 / fit,sensitivity,4.5,1.7841349057270528
+Batch 1 / fit,sensitivity,4.55,1.7885382189065553
+Batch 1 / fit,sensitivity,4.6,1.7928668902610654
+Batch 1 / fit,sensitivity,4.65,1.7971228017522318
+Batch 1 / fit,sensitivity,4.7,1.8013077726018805
+Batch 1 / fit,sensitivity,4.75,1.8054235618848875
+Batch 1 / fit,sensitivity,4.8,1.809471870994518
+Batch 1 / fit,sensitivity,4.85,1.8134543459874906
+Batch 1 / fit,sensitivity,4.9,1.8173725798155567
+Batch 1 / fit,sensitivity,4.95,1.8212281144499536
+Batch 1 / fit,sensitivity,5.0,1.8250224429046762
+Batch 1 / fit,sensitivity,5.05,1.8287570111641558
+Batch 1 / fit,sensitivity,5.1,1.8324332200205637
+Batch 1 / fit,sensitivity,5.15,1.8360524268256526
+Batch 1 / fit,sensitivity,5.2,1.839615947161732
+Batch 1 / fit,sensitivity,5.25,1.8431250564361017
+Batch 1 / fit,sensitivity,5.3,1.846580991403006
+Batch 1 / fit,sensitivity,5.35,1.8499849516169173
+Batch 1 / fit,sensitivity,5.4,1.85333810082074
+Batch 1 / fit,sensitivity,5.45,1.856641568272313
+Batch 1 / fit,sensitivity,5.5,1.8598964500123798
+Batch 1 / fit,sensitivity,5.55,1.8631038100770239
+Batch 1 / fit,sensitivity,5.6,1.866264681657382
+Batch 1 / fit,sensitivity,5.65,1.8693800682092945
+Batch 1 / fit,sensitivity,5.7,1.87245094451539
+Batch 1 / fit,sensitivity,5.75,1.8754782577019768
+Batch 1 / fit,sensitivity,5.8,1.8784629282129561
+Batch 1 / fit,sensitivity,5.85,1.8814058507428717
+Batch 1 / fit,sensitivity,5.9,1.8843078951310765
+Batch 1 / fit,sensitivity,5.95,1.8871699072188957
+Batch 1 / fit,sensitivity,6.0,1.8899927096715623
+Batch 1 / fit,sensitivity,6.05,1.892777102766596
+Batch 1 / fit,sensitivity,6.1,1.8955238651502246
+Batch 1 / fit,sensitivity,6.15,1.898233754563337
+Batch 1 / fit,sensitivity,6.2,1.9009075085383949
+Batch 1 / fit,sensitivity,6.25,1.9035458450686558
+Batch 1 / fit,sensitivity,6.3,1.906149463250969
+Batch 1 / fit,sensitivity,6.35,1.9087190439033683
+Batch 1 / fit,sensitivity,6.4,1.911255250158595
+Batch 1 / fit,sensitivity,6.45,1.913758728034648
+Batch 1 / fit,sensitivity,6.5,1.916230106983383
+Batch 1 / fit,sensitivity,6.55,1.9186700004181492
+Batch 1 / fit,sensitivity,6.6,1.9210790062213823
+Batch 1 / fit,sensitivity,6.65,1.923457707233046
+Batch 1 / fit,sensitivity,6.7,1.925806671720751
+Batch 1 / fit,sensitivity,6.75,1.9281264538323548
+Batch 1 / fit,sensitivity,6.8,1.9304175940317978
+Batch 1 / fit,sensitivity,6.85,1.9326806195188915
+Batch 1 / fit,sensitivity,6.9,1.934916044633751
+Batch 1 / fit,sensitivity,6.95,1.9371243712465172
+Batch 1 / fit,sensitivity,7.0,1.9393060891329914
+Batch 1 / fit,sensitivity,7.05,1.9414616763367756
+Batch 1 / fit,sensitivity,7.1,1.9435915995184738
+Batch 1 / fit,sensitivity,7.15,1.945696314292497
+Batch 1 / fit,sensitivity,7.2,1.9477762655519808
+Batch 1 / fit,sensitivity,7.25,1.9498318877822995
+Batch 1 / fit,sensitivity,7.3,1.951863605363643
+Batch 1 / fit,sensitivity,7.35,1.9538718328631008
+Batch 1 / fit,sensitivity,7.4,1.955856975316669
+Batch 1 / fit,sensitivity,7.45,1.957819428501593
+Batch 1 / fit,sensitivity,7.5,1.9597595791994218
+Batch 1 / fit,sensitivity,7.55,1.961677805450144
+Batch 1 / fit,sensitivity,7.6,1.9635744767977579
+Batch 1 / fit,sensitivity,7.65,1.9654499545276118
+Batch 1 / fit,sensitivity,7.7,1.9673045918958254
+Batch 1 / fit,sensitivity,7.75,1.9691387343511144
+Batch 1 / fit,sensitivity,7.8,1.9709527197492949
+Batch 1 / fit,sensitivity,7.85,1.9727468785607556
+Batch 1 / fit,sensitivity,7.9,1.9745215340711675
+Batch 1 / fit,sensitivity,7.95,1.9762770025756788
+Batch 1 / fit,sensitivity,8.0,1.9780135935668492
+Batch 1 / fit,sensitivity,8.05,1.9797316099165498
+Batch 1 / fit,sensitivity,8.1,1.9814313480520598
+Batch 1 / fit,sensitivity,8.15,1.9831130981265732
+Batch 1 / fit,sensitivity,8.2,1.9847771441843165
+Batch 1 / fit,sensitivity,8.25,1.986423764320484
+Batch 1 / fit,sensitivity,8.3,1.9880532308361725
+Batch 1 / fit,sensitivity,8.35,1.989665810388497
+Batch 1 / fit,sensitivity,8.4,1.9912617641360666
+Batch 1 / fit,sensitivity,8.45,1.9928413478799838
+Batch 1 / fit,sensitivity,8.5,1.9944048122005238
+Batch 1 / fit,sensitivity,8.55,1.995952402589653
+Batch 1 / fit,sensitivity,8.6,1.9974843595795333
+Batch 1 / fit,sensitivity,8.65,1.9990009188671471
+Batch 1 / fit,sensitivity,8.7,2.0005023114351883
+Batch 1 / fit,sensitivity,8.75,2.0019887636693396
+Batch 1 / fit,sensitivity,8.8,2.0034604974720684
+Batch 1 / fit,sensitivity,8.85,2.0049177303730614
+Batch 1 / fit,sensitivity,8.9,2.0063606756364054
+Batch 1 / fit,sensitivity,8.95,2.007789542364635
+Batch 1 / fit,sensitivity,9.0,2.0092045355997494
+Batch 1 / fit,sensitivity,9.05,2.010605856421299
+Batch 1 / fit,sensitivity,9.1,2.0119937020416434
+Batch 1 / fit,sensitivity,9.15,2.0133682658984737
+Batch 1 / fit,sensitivity,9.2,2.014729737744694
+Batch 1 / fit,sensitivity,9.25,2.0160783037357444
+Batch 1 / fit,sensitivity,9.3,2.017414146514449
+Batch 1 / fit,sensitivity,9.35,2.018737445293484
+Batch 1 / fit,sensitivity,9.4,2.020048375935521
+Batch 1 / fit,sensitivity,9.45,2.021347111031143
+Batch 1 / fit,sensitivity,9.5,2.0226338199745904
+Batch 1 / fit,sensitivity,9.55,2.023908669037416
+Batch 1 / fit,sensitivity,9.6,2.0251718214401104
+Batch 1 / fit,sensitivity,9.65,2.026423437421765
+Batch 1 / fit,sensitivity,9.7,2.0276636743078376
+Batch 1 / fit,sensitivity,9.75,2.0288926865760737
+Batch 1 / fit,sensitivity,9.8,2.0301106259206514
+Batch 1 / fit,sensitivity,9.85,2.0313176413145935
+Batch 1 / fit,sensitivity,9.9,2.0325138790705157
+Batch 1 / fit,sensitivity,9.95,2.0336994828997472
+Batch 1 / fit,sensitivity,10.0,2.0348745939698887
+Batch 1 / fit,sensitivity,10.05,2.0360393509608405
+Batch 1 / fit,sensitivity,10.1,2.037193890119366
+Batch 1 / fit,sensitivity,10.15,2.0383383453122175
+Batch 1 / fit,sensitivity,10.2,2.039472848077878
+Batch 1 / fit,sensitivity,10.25,2.0405975276769635
+Batch 1 / fit,sensitivity,10.3,2.0417125111413146
+Batch 1 / fit,sensitivity,10.35,2.0428179233218287
+Batch 1 / fit,sensitivity,10.4,2.0439138869350653
+Batch 1 / fit,sensitivity,10.45,2.045000522608658
+Batch 1 / fit,sensitivity,10.5,2.046077948925577
+Batch 1 / fit,sensitivity,10.55,2.0471462824672653
+Batch 1 / fit,sensitivity,10.6,2.048205637855692
+Batch 1 / fit,sensitivity,10.65,2.049256127794348
+Batch 1 / fit,sensitivity,10.7,2.050297863108217
+Batch 1 / fit,sensitivity,10.75,2.0513309527827484
+Batch 1 / fit,sensitivity,10.8,2.0523555040018704
+Batch 1 / fit,sensitivity,10.85,2.0533716221850584
+Batch 1 / fit,sensitivity,10.9,2.0543794110234943
+Batch 1 / fit,sensitivity,10.95,2.05537897251534
+Batch 1 / fit,sensitivity,11.0,2.0563704070001507
+Batch 1 / fit,sensitivity,11.05,2.057353813192452
+Batch 1 / fit,sensitivity,11.1,2.0583292882145034
+Batch 1 / fit,sensitivity,11.15,2.0592969276282758
+Batch 1 / fit,sensitivity,11.2,2.0602568254666562
+Batch 1 / fit,sensitivity,11.25,2.061209074263912
+Batch 1 / fit,sensitivity,11.3,2.0621537650854256
+Batch 1 / fit,sensitivity,11.35,2.063090987556726
+Batch 1 / fit,sensitivity,11.4,2.0640208298918337
+Batch 1 / fit,sensitivity,11.45,2.06494337892094
+Batch 1 / fit,sensitivity,11.5,2.0658587201174345
+Batch 1 / fit,sensitivity,11.55,2.0667669376243065
+Batch 1 / fit,sensitivity,11.6,2.0676681142799254
+Batch 1 / fit,sensitivity,11.65,2.068562331643233
+Batch 1 / fit,sensitivity,11.7,2.069449670018343
+Batch 1 / fit,sensitivity,11.75,2.070330208478589
+Batch 1 / fit,sensitivity,11.8,2.0712040248900045
+Batch 1 / fit,sensitivity,11.85,2.0720711959342863
+Batch 1 / fit,sensitivity,11.9,2.0729317971312193
+Batch 1 / fit,sensitivity,11.95,2.0737859028606045
+Batch 1 / fit,sensitivity,12.0,2.074633586383687
+Batch 1 / fit,Blok 1,1,1.0
+Batch 1 / fit,Blok 1,2,1.538876696994827
+Batch 1 / fit,Blok 1,4,1.851048456382329
+Batch 1 / fit,Blok 1,6,1.843137636055134
+Batch 1 / fit,Blok 1,8,2.388991501638621
+Batch 1 / fit,Blok 1,12,1.9014138232134536
+Batch 1 / fit,Blok 2,1,1.0
+Batch 1 / fit,Blok 2,2,1.5545718923037974
+Batch 1 / fit,Blok 2,4,1.8950617302707284
+Batch 1 / fit,Blok 2,6,1.4549854046588184
+Batch 1 / fit,Blok 2,8,2.372517131951213
+Batch 1 / fit,Blok 2,12,1.8257383340958735
+Batch 1 / fit,Blok 3,1,1.0
+Batch 1 / fit,Blok 3,2,1.2090846589485853
+Batch 1 / fit,Blok 3,4,1.5028324386055412
+Batch 1 / fit,Blok 3,6,2.2349208321297245
+Batch 1 / fit,Blok 3,8,2.000004007230793
+Batch 1 / fit,Blok 3,12,1.9349651893270132
+Batch 1 / fit,Geometric mean,1,1.0
+Batch 1 / fit,Geometric mean,2,1.4248105265522157
+Batch 1 / fit,Geometric mean,4,1.74040599244978
+Batch 1 / fit,Geometric mean,6,1.8164614381047481
+Batch 1 / fit,Geometric mean,8,2.2463888902350737
+Batch 1 / fit,Geometric mean,12,1.8868155459164566
+Batch 1 / residual,Nol,1,0
+Batch 1 / residual,Nol,12,0
+Batch 1 / residual,primary dalam fit,1,0.0
+Batch 1 / residual,primary dalam fit,2,0.04260227972835384
+Batch 1 / residual,primary dalam fit,4,0.03164682229053728
+Batch 1 / residual,primary dalam fit,6,-0.03836739235012021
+Batch 1 / residual,primary di luar fit,8,0.30874224917980153
+Batch 1 / residual,primary di luar fit,12,-0.14139015528653665
+Batch 1 / residual,sensitivity dalam fit,1,0.0
+Batch 1 / residual,sensitivity dalam fit,2,0.031007595738042237
+Batch 1 / residual,sensitivity dalam fit,4,0.004874335029080301
+Batch 1 / residual,sensitivity dalam fit,6,-0.07353127156681416
+Batch 1 / residual,sensitivity dalam fit,8,0.26837529666822446
+Batch 1 / residual,sensitivity dalam fit,12,-0.18781804046723027
+Batch 8 / fit,primary,1.0,1.0
+Batch 8 / fit,primary,1.05,1.0352906076471453
+Batch 8 / fit,primary,1.1,1.0696061071605953
+Batch 8 / fit,primary,1.15,1.102986362349452
+Batch 8 / fit,primary,1.2,1.135469093316364
+Batch 8 / fit,primary,1.25,1.1670900186452542
+Batch 8 / fit,primary,1.3,1.1978829864199847
+Batch 8 / fit,primary,1.35,1.2278800950842979
+Batch 8 / fit,primary,1.4,1.2571118050502617
+Batch 8 / fit,primary,1.45,1.285607041871019
+Batch 8 / fit,primary,1.5,1.3133932917124436
+Batch 8 / fit,primary,1.55,1.3404966897861017
+Batch 8 / fit,primary,1.6,1.3669421023415882
+Batch 8 / fit,primary,1.65,1.3927532027589287
+Batch 8 / fit,primary,1.7,1.4179525422304757
+Batch 8 / fit,primary,1.75,1.4425616154758734
+Batch 8 / fit,primary,1.8,1.466600921892584
+Batch 8 / fit,primary,1.85,1.490090022507618
+Batch 8 / fit,primary,1.9,1.5130475930630156
+Batch 8 / fit,primary,1.95,1.5354914735378697
+Batch 8 / fit,primary,2.0,1.5574387143828647
+Batch 8 / fit,primary,2.05,1.5789056197191604
+Batch 8 / fit,primary,2.1,1.5999077877316392
+Batch 8 / fit,primary,2.15,1.6204601484668189
+Batch 8 / fit,primary,2.2,1.6405769992279298
+Batch 8 / fit,primary,2.25,1.6602720377434808
+Batch 8 / fit,primary,2.3,1.6795583932710325
+Batch 8 / fit,primary,2.35,1.6984486557845897
+Batch 8 / fit,primary,2.4,1.7169549033819644
+Batch 8 / fit,primary,2.45,1.7350887280374931
+Batch 8 / fit,primary,2.5,1.7528612598154785
+Batch 8 / fit,primary,2.55,1.7702831896506488
+Batch 8 / fit,primary,2.6,1.787364790793599
+Batch 8 / fit,primary,2.65,1.804115939011609
+Batch 8 / fit,primary,2.7,1.8205461316283125
+Batch 8 / fit,primary,2.75,1.8366645054793294
+Batch 8 / fit,primary,2.8,1.8524798538552085
+Batch 8 / fit,primary,2.85,1.868000642497683
+Batch 8 / fit,primary,2.9,1.8832350247103837
+Batch 8 / fit,primary,2.95,1.8981908556406855
+Batch 8 / fit,primary,3.0,1.9128757057852455
+Batch 8 / fit,primary,3.05,1.9272968737680214
+Batch 8 / fit,primary,3.1,1.9414613984360864
+Batch 8 / fit,primary,3.15,1.9553760703153575
+Batch 8 / fit,primary,3.2,1.9690474424654092
+Batch 8 / fit,primary,3.25,1.9824818407698295
+Batch 8 / fit,primary,3.3,1.9956853736960676
+Batch 8 / fit,primary,3.35,2.008663941556408
+Batch 8 / fit,primary,3.4,2.0214232452995717
+Batch 8 / fit,primary,3.45,2.0339687948604683
+Batch 8 / fit,primary,3.5,2.0463059170937816
+Batch 8 / fit,primary,3.55,2.0584397633154046
+Batch 8 / fit,primary,3.6,2.070375316474135
+Batch 8 / fit,primary,3.65,2.0821173979746272
+Batch 8 / fit,primary,3.7,2.0936706741712103
+Batch 8 / fit,primary,3.75,2.1050396625509595
+Batch 8 / fit,primary,3.8,2.116228737623227
+Batch 8 / fit,primary,3.85,2.12724213653176
+Batch 8 / fit,primary,3.9,2.138083964404543
+Batch 8 / fit,primary,3.95,2.148758199455539
+Batch 8 / fit,primary,4.0,2.159268697851661
+Batch 8 / fit,primary,4.05,2.169619198357479
+Batch 8 / fit,primary,4.1,2.1798133267694144
+Batch 8 / fit,primary,4.15,2.1898546001504666
+Batch 8 / fit,primary,4.2,2.1997464308758725
+Batch 8 / fit,primary,4.25,2.2094921304994566
+Batch 8 / fit,primary,4.3,2.2190949134499007
+Batch 8 / fit,primary,4.35,2.228557900565568
+Batch 8 / fit,primary,4.4,2.2378841224760775
+Batch 8 / fit,primary,4.45,2.247076522838306
+Batch 8 / fit,primary,4.5,2.256137961434083
+Batch 8 / fit,primary,4.55,2.2650712171364273
+Batch 8 / fit,primary,4.6,2.2738789907507875
+Batch 8 / fit,primary,4.65,2.2825639077373845
+Batch 8 / fit,primary,4.7,2.2911285208204277
+Batch 8 / fit,primary,4.75,2.2995753124896448
+Batch 8 / fit,primary,4.8,2.307906697399283
+Batch 8 / fit,primary,4.85,2.316125024669438
+Batch 8 / fit,primary,4.9,2.3242325800943364
+Batch 8 / fit,primary,4.95,2.332231588261914
+Batch 8 / fit,primary,5.0,2.3401242145888297
+Batch 8 / fit,primary,5.05,2.347912567274826
+Batch 8 / fit,primary,5.1,2.3555986991801294
+Batch 8 / fit,primary,5.15,2.3631846096294225
+Batch 8 / fit,primary,5.2,2.3706722461456904
+Batch 8 / fit,primary,5.25,2.3780635061171345
+Batch 8 / fit,primary,5.3,2.385360238400113
+Batch 8 / fit,primary,5.35,2.3925642448609876
+Batch 8 / fit,primary,5.4,2.399677281859546
+Batch 8 / fit,primary,5.45,2.4067010616765936
+Batch 8 / fit,primary,5.5,2.4136372538881288
+Batch 8 / fit,primary,5.55,2.420487486688435
+Batch 8 / fit,primary,5.6,2.427253348164278
+Batch 8 / fit,primary,5.65,2.43393638752232
+Batch 8 / fit,primary,5.7,2.440538116271721
+Batch 8 / fit,primary,5.75,2.4470600093638444
+Batch 8 / fit,primary,5.8,2.453503506290864
+Batch 8 / fit,primary,5.85,2.4598700121449815
+Batch 8 / fit,primary,5.9,2.466160898639912
+Batch 8 / fit,primary,5.95,2.4723775050961785
+Batch 8 / fit,primary,6.0,2.47852113939171
+Batch 8 / fit,Primer di luar fit,6.0,2.47852113939171
+Batch 8 / fit,Primer di luar fit,6.05,2.484593078879163
+Batch 8 / fit,Primer di luar fit,6.1,2.4905945712713127
+Batch 8 / fit,Primer di luar fit,6.15,2.496526835495804
+Batch 8 / fit,Primer di luar fit,6.2,2.5023910625204935
+Batch 8 / fit,Primer di luar fit,6.25,2.508188416150558
+Batch 8 / fit,Primer di luar fit,6.3,2.513920033798485
+Batch 8 / fit,Primer di luar fit,6.35,2.5195870272280185
+Batch 8 / fit,Primer di luar fit,6.4,2.5251904832730854
+Batch 8 / fit,Primer di luar fit,6.45,2.5307314645326677
+Batch 8 / fit,Primer di luar fit,6.5,2.5362110100425705
+Batch 8 / fit,Primer di luar fit,6.55,2.5416301359249633
+Batch 8 / fit,Primer di luar fit,6.6,2.5469898360165515
+Batch 8 / fit,Primer di luar fit,6.65,2.5522910824762004
+Batch 8 / fit,Primer di luar fit,6.7,2.5575348263727804
+Batch 8 / fit,Primer di luar fit,6.75,2.562721998253992
+Batch 8 / fit,Primer di luar fit,6.8,2.567853508696875
+Batch 8 / fit,Primer di luar fit,6.85,2.572930248840692
+Batch 8 / fit,Primer di luar fit,6.9,2.5779530909028416
+Batch 8 / fit,Primer di luar fit,6.95,2.5829228886784223
+Batch 8 / fit,Primer di luar fit,7.0,2.587840478024056
+Batch 8 / fit,Primer di luar fit,7.05,2.592706677326541
+Batch 8 / fit,Primer di luar fit,7.1,2.597522287956891
+Batch 8 / fit,Primer di luar fit,7.15,2.6022880947102833
+Batch 8 / fit,Primer di luar fit,7.2,2.6070048662324337
+Batch 8 / fit,Primer di luar fit,7.25,2.6116733554328677
+Batch 8 / fit,Primer di luar fit,7.3,2.6162942998855763
+Batch 8 / fit,Primer di luar fit,7.35,2.6208684222174847
+Batch 8 / fit,Primer di luar fit,7.4,2.6253964304851753
+Batch 8 / fit,Primer di luar fit,7.45,2.6298790185402754
+Batch 8 / fit,Primer di luar fit,7.5,2.634316866383899
+Batch 8 / fit,Primer di luar fit,7.55,2.6387106405105345
+Batch 8 / fit,Primer di luar fit,7.6,2.6430609942417345
+Batch 8 / fit,Primer di luar fit,7.65,2.647368568049958
+Batch 8 / fit,Primer di luar fit,7.7,2.6516339898729147
+Batch 8 / fit,Primer di luar fit,7.75,2.655857875418714
+Batch 8 / fit,Primer di luar fit,7.8,2.660040828462156
+Batch 8 / fit,Primer di luar fit,7.85,2.664183441132438
+Batch 8 / fit,Primer di luar fit,7.9,2.668286294192584
+Batch 8 / fit,Primer di luar fit,7.95,2.6723499573108667
+Batch 8 / fit,Primer di luar fit,8.0,2.6763749893244855
+Batch 8 / fit,Primer di luar fit,8.05,2.680361938495765
+Batch 8 / fit,Primer di luar fit,8.1,2.6843113427611076
+Batch 8 / fit,Primer di luar fit,8.15,2.688223729972957
+Batch 8 / fit,Primer di luar fit,8.2,2.692099618134979
+Batch 8 / fit,Primer di luar fit,8.25,2.695939515630697
+Batch 8 / fit,Primer di luar fit,8.3,2.6997439214457897
+Batch 8 / fit,Primer di luar fit,8.35,2.7035133253842436
+Batch 8 / fit,Primer di luar fit,8.4,2.707248208278579
+Batch 8 / fit,Primer di luar fit,8.45,2.710949042194316
+Batch 8 / fit,Primer di luar fit,8.5,2.714616290628881
+Batch 8 / fit,Primer di luar fit,8.55,2.7182504087051185
+Batch 8 / fit,Primer di luar fit,8.6,2.721851843359583
+Batch 8 / fit,Primer di luar fit,8.65,2.7254210335257736
+Batch 8 / fit,Primer di luar fit,8.7,2.7289584103124684
+Batch 8 / fit,Primer di luar fit,8.75,2.7324643971773144
+Batch 8 / fit,Primer di luar fit,8.8,2.7359394100958077
+Batch 8 / fit,Primer di luar fit,8.85,2.7393838577258283
+Batch 8 / fit,Primer di luar fit,8.9,2.74279814156784
+Batch 8 / fit,Primer di luar fit,8.95,2.7461826561209084
+Batch 8 / fit,Primer di luar fit,9.0,2.749537789034648
+Batch 8 / fit,Primer di luar fit,9.05,2.7528639212572377
+Batch 8 / fit,Primer di luar fit,9.1,2.7561614271796073
+Batch 8 / fit,Primer di luar fit,9.15,2.7594306747759223
+Batch 8 / fit,Primer di luar fit,9.2,2.762672025740468
+Batch 8 / fit,Primer di luar fit,9.25,2.765885835621049
+Batch 8 / fit,Primer di luar fit,9.3,2.769072453948998
+Batch 8 / fit,Primer di luar fit,9.35,2.7722322243659008
+Batch 8 / fit,Primer di luar fit,9.4,2.775365484747135
+Batch 8 / fit,Primer di luar fit,9.45,2.7784725673223054
+Batch 8 / fit,Primer di luar fit,9.5,2.781553798792679
+Batch 8 / fit,Primer di luar fit,9.55,2.784609500445696
+Batch 8 / fit,Primer di luar fit,9.6,2.787639988266653
+Batch 8 / fit,Primer di luar fit,9.65,2.7906455730476263
+Batch 8 / fit,Primer di luar fit,9.7,2.7936265604937236
+Batch 8 / fit,Primer di luar fit,9.75,2.7965832513267395
+Batch 8 / fit,Primer di luar fit,9.8,2.799515941386283
+Batch 8 / fit,Primer di luar fit,9.85,2.8024249217284543
+Batch 8 / fit,Primer di luar fit,9.9,2.8053104787221397
+Batch 8 / fit,Primer di luar fit,9.95,2.8081728941429853
+Batch 8 / fit,Primer di luar fit,10.0,2.8110124452651233
+Batch 8 / fit,Primer di luar fit,10.05,2.8138294049507055
+Batch 8 / fit,Primer di luar fit,10.1,2.8166240417373114
+Batch 8 / fit,Primer di luar fit,10.15,2.8193966199232836
+Batch 8 / fit,Primer di luar fit,10.2,2.8221473996510507
+Batch 8 / fit,Primer di luar fit,10.25,2.824876636988497
+Batch 8 / fit,Primer di luar fit,10.3,2.8275845840084215
+Batch 8 / fit,Primer di luar fit,10.35,2.830271488866148
+Batch 8 / fit,Primer di luar fit,10.4,2.832937595875336
+Batch 8 / fit,Primer di luar fit,10.45,2.8355831455820275
+Batch 8 / fit,Primer di luar fit,10.5,2.8382083748370044
+Batch 8 / fit,Primer di luar fit,10.55,2.8408135168664654
+Batch 8 / fit,Primer di luar fit,10.6,2.843398801341102
+Batch 8 / fit,Primer di luar fit,10.65,2.845964454443597
+Batch 8 / fit,Primer di luar fit,10.7,2.848510698934583
+Batch 8 / fit,Primer di luar fit,10.75,2.851037754217123
+Batch 8 / fit,Primer di luar fit,10.8,2.8535458363997273
+Batch 8 / fit,Primer di luar fit,10.85,2.856035158357964
+Batch 8 / fit,Primer di luar fit,10.9,2.8585059297946858
+Batch 8 / fit,Primer di luar fit,10.95,2.8609583572989226
+Batch 8 / fit,Primer di luar fit,11.0,2.863392644403459
+Batch 8 / fit,Primer di luar fit,11.05,2.865808991641147
+Batch 8 / fit,Primer di luar fit,11.1,2.86820759659997
+Batch 8 / fit,Primer di luar fit,11.15,2.870588653976906
+Batch 8 / fit,Primer di luar fit,11.2,2.8729523556306087
+Batch 8 / fit,Primer di luar fit,11.25,2.8752988906329415
+Batch 8 / fit,Primer di luar fit,11.3,2.877628445319391
+Batch 8 / fit,Primer di luar fit,11.35,2.879941203338396
+Batch 8 / fit,Primer di luar fit,11.4,2.8822373456996053
+Batch 8 / fit,Primer di luar fit,11.45,2.884517050821105
+Batch 8 / fit,Primer di luar fit,11.5,2.8867804945756315
+Batch 8 / fit,Primer di luar fit,11.55,2.889027850335805
+Batch 8 / fit,Primer di luar fit,11.6,2.891259289018391
+Batch 8 / fit,Primer di luar fit,11.65,2.8934749791276375
+Batch 8 / fit,Primer di luar fit,11.7,2.895675086797689
+Batch 8 / fit,Primer di luar fit,11.75,2.8978597758341103
+Batch 8 / fit,Primer di luar fit,11.8,2.900029207754544
+Batch 8 / fit,Primer di luar fit,11.85,2.9021835418285162
+Batch 8 / fit,Primer di luar fit,11.9,2.9043229351164124
+Batch 8 / fit,Primer di luar fit,11.95,2.9064475425076486
+Batch 8 / fit,Primer di luar fit,12.0,2.908557516758054
+Batch 8 / fit,sensitivity,1.0,1.0
+Batch 8 / fit,sensitivity,1.05,1.0354919795699922
+Batch 8 / fit,sensitivity,1.1,1.0700165293887363
+Batch 8 / fit,sensitivity,1.15,1.103612672482947
+Batch 8 / fit,sensitivity,1.2,1.1363173609715673
+Batch 8 / fit,sensitivity,1.25,1.168165611642948
+Batch 8 / fit,sensitivity,1.3,1.1991906310185998
+Batch 8 / fit,sensitivity,1.35,1.229423930842537
+Batch 8 / fit,sensitivity,1.4,1.258895434840583
+Batch 8 / fit,sensitivity,1.45,1.2876335775099603
+Batch 8 / fit,sensitivity,1.5,1.3156653956247457
+Batch 8 / fit,sensitivity,1.55,1.3430166130761845
+Batch 8 / fit,sensitivity,1.6,1.3697117196074633
+Batch 8 / fit,sensitivity,1.65,1.3957740439494848
+Batch 8 / fit,sensitivity,1.7,1.4212258218167173
+Batch 8 / fit,sensitivity,1.75,1.4460882591796749
+Batch 8 / fit,sensitivity,1.8,1.4703815911924483
+Batch 8 / fit,sensitivity,1.85,1.4941251371194373
+Batch 8 / fit,sensitivity,1.9,1.5173373515746467
+Batch 8 / fit,sensitivity,1.95,1.540035872359155
+Batch 8 / fit,sensitivity,2.0,1.5622375651573654
+Batch 8 / fit,sensitivity,2.05,1.583958565330081
+Batch 8 / fit,sensitivity,2.1,1.6052143170220425
+Batch 8 / fit,sensitivity,2.15,1.6260196097831279
+Batch 8 / fit,sensitivity,2.2,1.646388612885699
+Batch 8 / fit,sensitivity,2.25,1.6663349075054297
+Batch 8 / fit,sensitivity,2.3,1.6858715169192107
+Batch 8 / fit,sensitivity,2.35,1.7050109348612255
+Batch 8 / fit,sensitivity,2.4,1.7237651521669415
+Batch 8 / fit,sensitivity,2.45,1.7421456818244143
+Batch 8 / fit,sensitivity,2.5,1.7601635825428805
+Batch 8 / fit,sensitivity,2.55,1.7778294809400272
+Batch 8 / fit,sensitivity,2.6,1.7951535924414712
+Batch 8 / fit,sensitivity,2.65,1.8121457409788158
+Batch 8 / fit,sensitivity,2.7,1.8288153775660982
+Batch 8 / fit,sensitivity,2.75,1.8451715978284338
+Batch 8 / fit,sensitivity,2.8,1.8612231585511685
+Batch 8 / fit,sensitivity,2.85,1.8769784933128009
+Batch 8 / fit,sensitivity,2.9,1.892445727260322
+Batch 8 / fit,sensitivity,2.95,1.9076326910813537
+Batch 8 / fit,sensitivity,3.0,1.922546934223572
+Batch 8 / fit,sensitivity,3.05,1.9371957374083013
+Batch 8 / fit,sensitivity,3.1,1.9515861244818622
+Batch 8 / fit,sensitivity,3.15,1.9657248736452002
+Batch 8 / fit,sensitivity,3.2,1.9796185280995218
+Batch 8 / fit,sensitivity,3.25,1.9932734061430588
+Batch 8 / fit,sensitivity,3.3,2.0066956107517027
+Batch 8 / fit,sensitivity,3.35,2.0198910386740248
+Batch 8 / fit,sensitivity,3.4,2.032865389069158
+Batch 8 / fit,sensitivity,3.45,2.045624171714126
+Batch 8 / fit,sensitivity,3.5,2.058172714805456
+Batch 8 / fit,sensitivity,3.55,2.070516172378268
+Batch 8 / fit,sensitivity,3.6,2.0826595313645617
+Batch 8 / fit,sensitivity,3.65,2.094607618310996
+Batch 8 / fit,sensitivity,3.7,2.1063651057751773
+Batch 8 / fit,sensitivity,3.75,2.1179365184182632
+Batch 8 / fit,sensitivity,3.8,2.129326238810572
+Batch 8 / fit,sensitivity,3.85,2.140538512965845
+Batch 8 / fit,sensitivity,3.9,2.1515774556188476
+Batch 8 / fit,sensitivity,3.95,2.162447055260082
+Batch 8 / fit,sensitivity,4.0,2.173151178940567
+Batch 8 / fit,sensitivity,4.05,2.183693576858826
+Batch 8 / fit,sensitivity,4.1,2.1940778867415287
+Batch 8 / fit,sensitivity,4.15,2.204307638028529
+Batch 8 / fit,sensitivity,4.2,2.2143862558724163
+Batch 8 / fit,sensitivity,4.25,2.2243170649620945
+Batch 8 / fit,sensitivity,4.3,2.2341032931793667
+Batch 8 / fit,sensitivity,4.35,2.2437480750969634
+Batch 8 / fit,sensitivity,4.4,2.253254455325984
+Batch 8 / fit,sensitivity,4.45,2.2626253917202575
+Batch 8 / fit,sensitivity,4.5,2.2718637584447063
+Batch 8 / fit,sensitivity,4.55,2.280972348914404
+Batch 8 / fit,sensitivity,4.6,2.2899538786106364
+Batch 8 / fit,sensitivity,4.65,2.29881098777993
+Batch 8 / fit,sensitivity,4.7,2.3075462440216836
+Batch 8 / fit,sensitivity,4.75,2.3161621447697316
+Batch 8 / fit,sensitivity,4.8,2.324661119672874
+Batch 8 / fit,sensitivity,4.85,2.333045532879145
+Batch 8 / fit,sensitivity,4.9,2.3413176852283226
+Batch 8 / fit,sensitivity,4.95,2.349479816356959
+Batch 8 / fit,sensitivity,5.0,2.357534106719976
+Batch 8 / fit,sensitivity,5.05,2.3654826795326516
+Batch 8 / fit,sensitivity,5.1,2.373327602636639
+Batch 8 / fit,sensitivity,5.15,2.381070890293458
+Batch 8 / fit,sensitivity,5.2,2.3887145049087293
+Batch 8 / fit,sensitivity,5.25,2.3962603586902507
+Batch 8 / fit,sensitivity,5.3,2.4037103152428556
+Batch 8 / fit,sensitivity,5.35,2.4110661911028517
+Batch 8 / fit,sensitivity,5.4,2.4183297572146945
+Batch 8 / fit,sensitivity,5.45,2.4255027403524085
+Batch 8 / fit,sensitivity,5.5,2.4325868244881654
+Batch 8 / fit,sensitivity,5.55,2.4395836521102874
+Batch 8 / fit,sensitivity,5.6,2.446494825492846
+Batch 8 / fit,sensitivity,5.65,2.4533219079189195
+Batch 8 / fit,sensitivity,5.7,2.4600664248594666
+Batch 8 / fit,sensitivity,5.75,2.466729865109688
+Batch 8 / fit,sensitivity,5.8,2.473313681884651
+Batch 8 / fit,sensitivity,5.85,2.4798192938758707
+Batch 8 / fit,sensitivity,5.9,2.4862480862704626
+Batch 8 / fit,sensitivity,5.95,2.492601411734406
+Batch 8 / fit,sensitivity,6.0,2.4988805913613783
+Batch 8 / fit,sensitivity,6.05,2.5050869155885667
+Batch 8 / fit,sensitivity,6.1,2.5112216450807825
+Batch 8 / fit,sensitivity,6.15,2.517286011584154
+Batch 8 / fit,sensitivity,6.2,2.523281218750617
+Batch 8 / fit,sensitivity,6.25,2.5292084429343515
+Batch 8 / fit,sensitivity,6.3,2.5350688339612804
+Batch 8 / fit,sensitivity,6.35,2.540863515872683
+Batch 8 / fit,sensitivity,6.4,2.5465935876439394
+Batch 8 / fit,sensitivity,6.45,2.552260123879355
+Batch 8 / fit,sensitivity,6.5,2.557864175484018
+Batch 8 / fit,sensitivity,6.55,2.5634067703135317
+Batch 8 / fit,sensitivity,6.6,2.5688889138025055
+Batch 8 / fit,sensitivity,6.65,2.574311589572583
+Batch 8 / fit,sensitivity,6.7,2.579675760020794
+Batch 8 / fit,sensitivity,6.75,2.584982366888962
+Batch 8 / fit,sensitivity,6.8,2.5902323318148857
+Batch 8 / fit,sensitivity,6.85,2.5954265568659545
+Batch 8 / fit,sensitivity,6.9,2.6005659250558653
+Batch 8 / fit,sensitivity,6.95,2.6056513008450493
+Batch 8 / fit,sensitivity,7.0,2.6106835306254137
+Batch 8 / fit,sensitivity,7.05,2.6156634431899586
+Batch 8 / fit,sensitivity,7.1,2.6205918501878283
+Batch 8 / fit,sensitivity,7.15,2.6254695465653133
+Batch 8 / fit,sensitivity,7.2,2.630297310993308
+Batch 8 / fit,sensitivity,7.25,2.635075906281711
+Batch 8 / fit,sensitivity,7.3,2.6398060797812253
+Batch 8 / fit,sensitivity,7.35,2.6444885637730042
+Batch 8 / fit,sensitivity,7.4,2.649124075846579
+Batch 8 / fit,sensitivity,7.45,2.653713319266459
+Batch 8 / fit,sensitivity,7.5,2.658256983327815
+Batch 8 / fit,sensitivity,7.55,2.6627557437016196
+Batch 8 / fit,sensitivity,7.6,2.667210262769599
+Batch 8 / fit,sensitivity,7.65,2.671621189949353
+Batch 8 / fit,sensitivity,7.7,2.675989162009983
+Batch 8 / fit,sensitivity,7.75,2.6803148033785313
+Batch 8 / fit,sensitivity,7.8,2.6845987264375664
+Batch 8 / fit,sensitivity,7.85,2.6888415318141936
+Batch 8 / fit,sensitivity,7.9,2.6930438086607804
+Batch 8 / fit,sensitivity,7.95,2.6972061349276855
+Batch 8 / fit,sensitivity,8.0,2.701329077628233
+Batch 8 / fit,sensitivity,8.05,2.7054131930962133
+Batch 8 / fit,sensitivity,8.1,2.7094590272361327
+Batch 8 / fit,sensitivity,8.15,2.7134671157664667
+Batch 8 / fit,sensitivity,8.2,2.7174379844561307
+Batch 8 / fit,sensitivity,8.25,2.7213721493543988
+Batch 8 / fit,sensitivity,8.3,2.725270117014471
+Batch 8 / fit,sensitivity,8.35,2.7291323847109012
+Batch 8 / fit,sensitivity,8.4,2.732959440651079
+Batch 8 / fit,sensitivity,8.45,2.736751764180949
+Batch 8 / fit,sensitivity,8.5,2.740509825985161
+Batch 8 / fit,sensitivity,8.55,2.7442340882818144
+Batch 8 / fit,sensitivity,8.6,2.747925005011973
+Batch 8 / fit,sensitivity,8.65,2.7515830220241138
+Batch 8 / fit,sensitivity,8.7,2.7552085772536627
+Batch 8 / fit,sensitivity,8.75,2.758802100897775
+Batch 8 / fit,sensitivity,8.8,2.7623640155854994
+Batch 8 / fit,sensitivity,8.85,2.7658947365434754
+Batch 8 / fit,sensitivity,8.9,2.7693946717572935
+Batch 8 / fit,sensitivity,8.95,2.7728642221286535
+Batch 8 / fit,sensitivity,9.0,2.776303781628451
+Batch 8 / fit,sensitivity,9.05,2.779713737445902
+Batch 8 / fit,sensitivity,9.1,2.7830944701338463
+Batch 8 / fit,sensitivity,9.15,2.786446353750319
+Batch 8 / fit,sensitivity,9.2,2.7897697559965193
+Batch 8 / fit,sensitivity,9.25,2.7930650383512803
+Batch 8 / fit,sensitivity,9.3,2.7963325562021306
+Batch 8 / fit,sensitivity,9.35,2.7995726589730645
+Batch 8 / fit,sensitivity,9.4,2.802785690249108
+Batch 8 / fit,sensitivity,9.45,2.8059719878977742
+Batch 8 / fit,sensitivity,9.5,2.809131884187499
+Batch 8 / fit,sensitivity,9.55,2.812265705903148
+Batch 8 / fit,sensitivity,9.6,2.8153737744586733
+Batch 8 / fit,sensitivity,9.65,2.8184564060070048
+Batch 8 / fit,sensitivity,9.7,2.821513911547253
+Batch 8 / fit,sensitivity,9.75,2.8245465970293058
+Batch 8 / fit,sensitivity,9.8,2.8275547634558817
+Batch 8 / fit,sensitivity,9.85,2.830538706982123
+Batch 8 / fit,sensitivity,9.9,2.8334987190127894
+Batch 8 / fit,sensitivity,9.95,2.836435086297126
+Batch 8 / fit,sensitivity,10.0,2.8393480910214626
+Batch 8 / fit,sensitivity,10.05,2.8422380108996146
+Batch 8 / fit,sensitivity,10.1,2.8451051192611416
+Batch 8 / fit,sensitivity,10.15,2.8479496851375266
+Batch 8 / fit,sensitivity,10.2,2.8507719733463253
+Batch 8 / fit,sensitivity,10.25,2.8535722445733533
+Batch 8 / fit,sensitivity,10.3,2.8563507554529517
+Batch 8 / fit,sensitivity,10.35,2.859107758646388
+Batch 8 / fit,sensitivity,10.4,2.861843502918451
+Batch 8 / fit,sensitivity,10.45,2.86455823321227
+Batch 8 / fit,sensitivity,10.5,2.8672521907224278
+Batch 8 / fit,sensitivity,10.55,2.86992561296639
+Batch 8 / fit,sensitivity,10.6,2.8725787338543163
+Batch 8 / fit,sensitivity,10.65,2.875211783757286
+Batch 8 / fit,sensitivity,10.7,2.877824989573973
+Batch 8 / fit,sensitivity,10.75,2.8804185747958306
+Batch 8 / fit,sensitivity,10.8,2.882992759570806
+Batch 8 / fit,sensitivity,10.85,2.885547760765632
+Batch 8 / fit,sensitivity,10.9,2.8880837920267326
+Batch 8 / fit,sensitivity,10.95,2.890601063839772
+Batch 8 / fit,sensitivity,11.0,2.893099783587897
+Batch 8 / fit,sensitivity,11.05,2.895580155608686
+Batch 8 / fit,sensitivity,11.1,2.898042381249854
+Batch 8 / fit,sensitivity,11.15,2.9004866589237377
+Batch 8 / fit,sensitivity,11.2,2.9029131841605915
+Batch 8 / fit,sensitivity,11.25,2.905322149660732
+Batch 8 / fit,sensitivity,11.3,2.90771374534555
+Batch 8 / fit,sensitivity,11.35,2.910088158407421
+Batch 8 / fit,sensitivity,11.4,2.9124455733585517
+Batch 8 / fit,sensitivity,11.45,2.914786172078773
+Batch 8 / fit,sensitivity,11.5,2.917110133862318
+Batch 8 / fit,sensitivity,11.55,2.9194176354636054
+Batch 8 / fit,sensitivity,11.6,2.921708851142055
+Batch 8 / fit,sensitivity,11.65,2.9239839527059517
+Batch 8 / fit,sensitivity,11.7,2.9262431095553962
+Batch 8 / fit,sensitivity,11.75,2.9284864887243494
+Batch 8 / fit,sensitivity,11.8,2.9307142549217984
+Batch 8 / fit,sensitivity,11.85,2.932926570572073
+Batch 8 / fit,sensitivity,11.9,2.935123595854317
+Batch 8 / fit,sensitivity,11.95,2.9373054887411527
+Batch 8 / fit,sensitivity,12.0,2.939472405036541
+Batch 8 / fit,Blok 1,1,1.0
+Batch 8 / fit,Blok 1,2,1.8843072629216946
+Batch 8 / fit,Blok 1,4,2.2468255524399137
+Batch 8 / fit,Blok 1,6,2.7196142163692527
+Batch 8 / fit,Blok 1,8,3.0969496409317188
+Batch 8 / fit,Blok 1,12,2.9626079094576543
+Batch 8 / fit,Blok 2,1,1.0
+Batch 8 / fit,Blok 2,2,1.6599498233083771
+Batch 8 / fit,Blok 2,4,2.082128145662014
+Batch 8 / fit,Blok 2,6,2.0590944803155575
+Batch 8 / fit,Blok 2,8,2.6739125711347884
+Batch 8 / fit,Blok 2,12,2.9052358259587363
+Batch 8 / fit,Blok 3,1,1.0
+Batch 8 / fit,Blok 3,2,1.7574543829024043
+Batch 8 / fit,Blok 3,4,2.1193907702719597
+Batch 8 / fit,Blok 3,6,2.5841233266312553
+Batch 8 / fit,Blok 3,8,2.9326681406877104
+Batch 8 / fit,Blok 3,12,2.5593940680982827
+Batch 8 / fit,Geometric mean,1,1.0
+Batch 8 / fit,Geometric mean,2,1.764859950514351
+Batch 8 / fit,Geometric mean,4,2.148305049806234
+Batch 8 / fit,Geometric mean,6,2.4368694935395765
+Batch 8 / fit,Geometric mean,8,2.8958857413519805
+Batch 8 / fit,Geometric mean,12,2.8032655679124865
+Batch 8 / residual,Nol,1,0
+Batch 8 / residual,Nol,12,0
+Batch 8 / residual,primary dalam fit,1,0.0
+Batch 8 / residual,primary dalam fit,2,0.20742123613148622
+Batch 8 / residual,primary dalam fit,4,-0.010963648045426932
+Batch 8 / residual,primary dalam fit,6,-0.041651645852133434
+Batch 8 / residual,primary di luar fit,8,0.21951075202749504
+Batch 8 / residual,primary di luar fit,12,-0.1052919488455677
+Batch 8 / residual,sensitivity dalam fit,1,0.0
+Batch 8 / residual,sensitivity dalam fit,2,0.2026223853569855
+Batch 8 / residual,sensitivity dalam fit,4,-0.02484612913433315
+Batch 8 / residual,sensitivity dalam fit,6,-0.06201109782180181
+Batch 8 / residual,sensitivity dalam fit,8,0.19455666372374747
+Batch 8 / residual,sensitivity dalam fit,12,-0.13620683712405457
+Batch 32 / fit,primary,1.0,1.0
+Batch 32 / fit,primary,1.05,1.038997990973408
+Batch 32 / fit,primary,1.1,1.0771872063836065
+Batch 32 / fit,primary,1.15,1.1145925476933614
+Batch 32 / fit,primary,1.2,1.1512379044925183
+Batch 32 / fit,primary,1.25,1.1871462053780424
+Batch 32 / fit,primary,1.3,1.2223394657945459
+Batch 32 / fit,primary,1.35,1.2568388330450493
+Batch 32 / fit,primary,1.4,1.2906646286653478
+Batch 32 / fit,primary,1.45,1.3238363883404032
+Batch 32 / fit,primary,1.5,1.3563728995274984
+Batch 32 / fit,primary,1.55,1.3882922369384185
+Batch 32 / fit,primary,1.6,1.4196117960214487
+Batch 32 / fit,primary,1.65,1.4503483245735191
+Batch 32 / fit,primary,1.7,1.4805179526031964
+Batch 32 / fit,primary,1.75,1.5101362205564084
+Batch 32 / fit,primary,1.8,1.5392181060086771
+Batch 32 / fit,primary,1.85,1.567778048920188
+Batch 32 / fit,primary,1.9,1.595829975543168
+Batch 32 / fit,primary,1.95,1.6233873210647376
+Batch 32 / fit,primary,2.0,1.6504630510625857
+Batch 32 / fit,primary,2.05,1.677069681845458
+Batch 32 / fit,primary,2.1,1.7032192997454971
+Batch 32 / fit,primary,2.15,1.7289235794249196
+Batch 32 / fit,primary,2.2,1.7541938012552751
+Batch 32 / fit,primary,2.25,1.779040867823653
+Batch 32 / fit,primary,2.3,1.803475319616568
+Batch 32 / fit,primary,2.35,1.8275073499289378
+Batch 32 / fit,primary,2.4,1.8511468190424436
+Batch 32 / fit,primary,2.45,1.8744032677147204
+Batch 32 / fit,primary,2.5,1.8972859300181273
+Batch 32 / fit,primary,2.55,1.9198037455644152
+Batch 32 / fit,primary,2.6,1.941965371149273
+Batch 32 / fit,primary,2.65,1.9637791918486227
+Batch 32 / fit,primary,2.7,1.985253331596557
+Batch 32 / fit,primary,2.75,2.0063956632729263
+Batch 32 / fit,primary,2.8,2.0272138183269175
+Batch 32 / fit,primary,2.85,2.0477151959613185
+Batch 32 / fit,primary,2.9,2.067906971900691
+Batch 32 / fit,primary,2.95,2.087796106765292
+Batch 32 / fit,primary,3.0,2.107389354071252
+Batch 32 / fit,primary,3.05,2.1266932678763446
+Batch 32 / fit,primary,3.1,2.145714210089519
+Batch 32 / fit,primary,3.15,2.1644583574613288
+Batch 32 / fit,primary,3.2,2.1829317082713864
+Batch 32 / fit,primary,3.25,2.201140088728056
+Batch 32 / fit,primary,3.3,2.219089159094726
+Batch 32 / fit,primary,3.35,2.2367844195561988
+Batch 32 / fit,primary,3.4,2.254231215837961
+Batch 32 / fit,primary,3.45,2.271434744590402
+Batch 32 / fit,primary,3.5,2.2884000585493665
+Batch 32 / fit,primary,3.55,2.30513207148381
+Batch 32 / fit,primary,3.6,2.3216355629407346
+Batch 32 / fit,primary,3.65,2.3379151827970235
+Batch 32 / fit,primary,3.7,2.35397545562729
+Batch 32 / fit,primary,3.75,2.3698207848963517
+Batch 32 / fit,primary,3.8,2.3854554569844946
+Batch 32 / fit,primary,3.85,2.4008836450532507
+Batch 32 / fit,primary,3.9,2.416109412759024
+Batch 32 / fit,primary,3.95,2.43113671782149
+Batch 32 / fit,primary,4.0,2.44596941545337
+Batch 32 / fit,primary,4.05,2.4606112616578035
+Batch 32 / fit,primary,4.1,2.47506591639926
+Batch 32 / fit,primary,4.15,2.4893369466536015
+Batch 32 / fit,primary,4.2,2.503427829342645
+Batch 32 / fit,primary,4.25,2.5173419541582818
+Batch 32 / fit,primary,4.3,2.531082626280991
+Batch 32 / fit,primary,4.35,2.5446530689973077
+Batch 32 / fit,primary,4.4,2.5580564262206114
+Batch 32 / fit,primary,4.45,2.571295764919377
+Batch 32 / fit,primary,4.5,2.5843740774568174
+Batch 32 / fit,primary,4.55,2.5972942838456774
+Batch 32 / fit,primary,4.6,2.610059233921739
+Batch 32 / fit,primary,4.65,2.6226717094394463
+Batch 32 / fit,primary,4.7,2.6351344260928737
+Batch 32 / fit,primary,4.75,2.647450035465135
+Batch 32 / fit,primary,4.8,2.659621126909163
+Batch 32 / fit,primary,4.85,2.6716502293626685
+Batch 32 / fit,primary,4.9,2.6835398130999395
+Batch 32 / fit,primary,4.95,2.695292291423048
+Batch 32 / fit,primary,5.0,2.7069100222948763
+Batch 32 / fit,primary,5.05,2.718395309916301
+Batch 32 / fit,primary,5.1,2.729750406249735
+Batch 32 / fit,primary,5.15,2.7409775124911584
+Batch 32 / fit,primary,5.2,2.752078780492645
+Batch 32 / fit,primary,5.25,2.7630563141373305
+Batch 32 / fit,primary,5.3,2.773912170668651
+Batch 32 / fit,primary,5.35,2.7846483619756297
+Batch 32 / fit,primary,5.4,2.795266855835895
+Batch 32 / fit,primary,5.45,2.8057695771180313
+Batch 32 / fit,primary,5.5,2.8161584089448293
+Batch 32 / fit,primary,5.55,2.826435193818887
+Batch 32 / fit,primary,5.6,2.8366017347119903
+Batch 32 / fit,primary,5.65,2.8466597961196247
+Batch 32 / fit,primary,5.7,2.856611105081903
+Batch 32 / fit,primary,5.75,2.866457352172165
+Batch 32 / fit,primary,5.8,2.876200192454425
+Batch 32 / fit,primary,5.85,2.8858412464108154
+Batch 32 / fit,primary,5.9,2.895382100840108
+Batch 32 / fit,primary,5.95,2.9048243097283675
+Batch 32 / fit,primary,6.0,2.914169395092743
+Batch 32 / fit,Primer di luar fit,6.0,2.914169395092743
+Batch 32 / fit,Primer di luar fit,6.05,2.923418847799346
+Batch 32 / fit,Primer di luar fit,6.1,2.932574128356153
+Batch 32 / fit,Primer di luar fit,6.15,2.9416366676818124
+Batch 32 / fit,Primer di luar fit,6.2,2.9506078678511987
+Batch 32 / fit,Primer di luar fit,6.25,2.959489102818549
+Batch 32 / fit,Primer di luar fit,6.3,2.9682817191189406
+Batch 32 / fit,Primer di luar fit,6.35,2.9769870365488815
+Batch 32 / fit,Primer di luar fit,6.4,2.9856063488267273
+Batch 32 / fit,Primer di luar fit,6.45,2.9941409242336174
+Batch 32 / fit,Primer di luar fit,6.5,3.0025920062356093
+Batch 32 / fit,Primer di luar fit,6.55,3.01096081408763
+Batch 32 / fit,Primer di luar fit,6.6,3.0192485434198826
+Batch 32 / fit,Primer di luar fit,6.65,3.0274563668072925
+Batch 32 / fit,Primer di luar fit,6.7,3.0355854343225546
+Batch 32 / fit,Primer di luar fit,6.75,3.0436368740733415
+Batch 32 / fit,Primer di luar fit,6.8,3.051611792724196
+Batch 32 / fit,Primer di luar fit,6.85,3.059511276003609
+Batch 32 / fit,Primer di luar fit,6.9,3.0673363891967806
+Batch 32 / fit,Primer di luar fit,6.95,3.075088177624523
+Batch 32 / fit,Primer di luar fit,7.0,3.082767667108773
+Batch 32 / fit,Primer di luar fit,7.05,3.0903758644251305
+Batch 32 / fit,Primer di luar fit,7.1,3.097913757742854
+Batch 32 / fit,Primer di luar fit,7.15,3.10538231705272
+Batch 32 / fit,Primer di luar fit,7.2,3.112782494583125
+Batch 32 / fit,Primer di luar fit,7.25,3.1201152252048105
+Batch 32 / fit,Primer di luar fit,7.3,3.127381426824573
+Batch 32 / fit,Primer di luar fit,7.35,3.134582000768308
+Batch 32 / fit,Primer di luar fit,7.4,3.1417178321537182
+Batch 32 / fit,Primer di luar fit,7.45,3.1487897902530135
+Batch 32 / fit,Primer di luar fit,7.5,3.155798728845921
+Batch 32 / fit,Primer di luar fit,7.55,3.162745486563289
+Batch 32 / fit,Primer di luar fit,7.6,3.1696308872215955
+Batch 32 / fit,Primer di luar fit,7.65,3.176455740148629
+Batch 32 / fit,Primer di luar fit,7.7,3.1832208405006144
+Batch 32 / fit,Primer di luar fit,7.75,3.189926969571045
+Batch 32 / fit,Primer di luar fit,7.8,3.196574895091477
+Batch 32 / fit,Primer di luar fit,7.85,3.2031653715245203
+Batch 32 / fit,Primer di luar fit,7.9,3.209699140349273
+Batch 32 / fit,Primer di luar fit,7.95,3.216176930339412
+Batch 32 / fit,Primer di luar fit,8.0,3.2225994578341752
+Batch 32 / fit,Primer di luar fit,8.05,3.228967427002427
+Batch 32 / fit,Primer di luar fit,8.1,3.235281530100033
+Batch 32 / fit,Primer di luar fit,8.15,3.241542447720724
+Batch 32 / fit,Primer di luar fit,8.2,3.2477508490406497
+Batch 32 / fit,Primer di luar fit,8.25,3.2539073920568073
+Batch 32 / fit,Primer di luar fit,8.3,3.260012723819513
+Batch 32 / fit,Primer di luar fit,8.35,3.266067480659102
+Batch 32 / fit,Primer di luar fit,8.4,3.2720722884070166
+Batch 32 / fit,Primer di luar fit,8.45,3.2780277626114454
+Batch 32 / fit,Primer di luar fit,8.5,3.283934508747667
+Batch 32 / fit,Primer di luar fit,8.55,3.289793122423256
+Batch 32 / fit,Primer di luar fit,8.6,3.2956041895782895
+Batch 32 / fit,Primer di luar fit,8.65,3.301368286680696
+Batch 32 / fit,Primer di luar fit,8.7,3.307085980916898
+Batch 32 / fit,Primer di luar fit,8.75,3.3127578303778535
+Batch 32 / fit,Primer di luar fit,8.8,3.3183843842406517
+Batch 32 / fit,Primer di luar fit,8.85,3.323966182945769
+Batch 32 / fit,Primer di luar fit,8.9,3.329503758370118
+Batch 32 / fit,Primer di luar fit,8.95,3.3349976339959926
+Batch 32 / fit,Primer di luar fit,9.0,3.3404483250760335
+Batch 32 / fit,Primer di luar fit,9.05,3.3458563387943183
+Batch 32 / fit,Primer di luar fit,9.1,3.351222174423681
+Batch 32 / fit,Primer di luar fit,9.15,3.356546323479369
+Batch 32 / fit,Primer di luar fit,9.2,3.3618292698691223
+Batch 32 / fit,Primer di luar fit,9.25,3.3670714900398
+Batch 32 / fit,Primer di luar fit,9.3,3.3722734531206084
+Batch 32 / fit,Primer di luar fit,9.35,3.377435621063055
+Batch 32 / fit,Primer di luar fit,9.4,3.3825584487777016
+Batch 32 / fit,Primer di luar fit,9.45,3.3876423842677963
+Batch 32 / fit,Primer di luar fit,9.5,3.392687868759881
+Batch 32 / fit,Primer di luar fit,9.55,3.397695336831442
+Batch 32 / fit,Primer di luar fit,9.6,3.402665216535685
+Batch 32 / fit,Primer di luar fit,9.65,3.407597929523518
+Batch 32 / fit,Primer di luar fit,9.7,3.4124938911627978
+Batch 32 / fit,Primer di luar fit,9.75,3.417353510654928
+Batch 32 / fit,Primer di luar fit,9.8,3.4221771911488683
+Batch 32 / fit,Primer di luar fit,9.85,3.4269653298526217
+Batch 32 / fit,Primer di luar fit,9.9,3.431718318142271
+Batch 32 / fit,Primer di luar fit,9.95,3.436436541668615
+Batch 32 / fit,Primer di luar fit,10.0,3.4411203804614847
+Batch 32 / fit,Primer di luar fit,10.05,3.4457702090317746
+Batch 32 / fit,Primer di luar fit,10.1,3.4503863964712678
+Batch 32 / fit,Primer di luar fit,10.15,3.4549693065503
+Batch 32 / fit,Primer di luar fit,10.2,3.4595192978133187
+Batch 32 / fit,Primer di luar fit,10.25,3.464036723672389
+Batch 32 / fit,Primer di luar fit,10.3,3.468521932498702
+Batch 32 / fit,Primer di luar fit,10.35,3.4729752677121315
+Batch 32 / fit,Primer di luar fit,10.4,3.4773970678688855
+Batch 32 / fit,Primer di luar fit,10.45,3.481787666747304
+Batch 32 / fit,Primer di luar fit,10.5,3.4861473934318505
+Batch 32 / fit,Primer di luar fit,10.55,3.490476572395331
+Batch 32 / fit,Primer di luar fit,10.6,3.4947755235793942
+Batch 32 / fit,Primer di luar fit,10.65,3.4990445624733555
+Batch 32 / fit,Primer di luar fit,10.7,3.5032840001913734
+Batch 32 / fit,Primer di luar fit,10.75,3.5074941435480302
+Batch 32 / fit,Primer di luar fit,10.8,3.5116752951323544
+Batch 32 / fit,Primer di luar fit,10.85,3.515827753380312
+Batch 32 / fit,Primer di luar fit,10.9,3.5199518126458154
+Batch 32 / fit,Primer di luar fit,10.95,3.524047763270281
+Batch 32 / fit,Primer di luar fit,11.0,3.528115891650765
+Batch 32 / fit,Primer di luar fit,11.05,3.5321564803067202
+Batch 32 / fit,Primer di luar fit,11.1,3.5361698079453974
+Batch 32 / fit,Primer di luar fit,11.15,3.5401561495259326
+Batch 32 / fit,Primer di luar fit,11.2,3.54411577632214
+Batch 32 / fit,Primer di luar fit,11.25,3.54804895598405
+Batch 32 / fit,Primer di luar fit,11.3,3.551955952598217
+Batch 32 / fit,Primer di luar fit,11.35,3.5558370267468318
+Batch 32 / fit,Primer di luar fit,11.4,3.5596924355656507
+Batch 32 / fit,Primer di luar fit,11.45,3.5635224328007906
+Batch 32 / fit,Primer di luar fit,11.5,3.5673272688643958
+Batch 32 / fit,Primer di luar fit,11.55,3.5711071908892187
+Batch 32 / fit,Primer di luar fit,11.6,3.5748624427821247
+Batch 32 / fit,Primer di luar fit,11.65,3.578593265276559
+Batch 32 / fit,Primer di luar fit,11.7,3.5822998959839882
+Batch 32 / fit,Primer di luar fit,11.75,3.5859825694443486
+Batch 32 / fit,Primer di luar fit,11.8,3.5896415171755156
+Batch 32 / fit,Primer di luar fit,11.85,3.5932769677218213
+Batch 32 / fit,Primer di luar fit,11.9,3.596889146701642
+Batch 32 / fit,Primer di luar fit,11.95,3.600478276854072
+Batch 32 / fit,Primer di luar fit,12.0,3.604044578084712
+Batch 32 / fit,sensitivity,1.0,1.0
+Batch 32 / fit,sensitivity,1.05,1.0385021380725548
+Batch 32 / fit,sensitivity,1.1,1.0761701863492696
+Batch 32 / fit,sensitivity,1.15,1.1130309583087854
+Batch 32 / fit,sensitivity,1.2,1.1491101303177145
+Batch 32 / fit,sensitivity,1.25,1.184432301276896
+Batch 32 / fit,sensitivity,1.3,1.219021048552197
+Batch 32 / fit,sensitivity,1.35,1.2528989804570974
+Batch 32 / fit,sensitivity,1.4,1.2860877855325574
+Batch 32 / fit,sensitivity,1.45,1.3186082788498903
+Batch 32 / fit,sensitivity,1.5,1.3504804455443589
+Batch 32 / fit,sensitivity,1.55,1.3817234817708193
+Batch 32 / fit,sensitivity,1.6,1.4123558332577786
+Batch 32 / fit,sensitivity,1.65,1.4423952316225648
+Batch 32 / fit,sensitivity,1.7,1.471858728597847
+Batch 32 / fit,sensitivity,1.75,1.5007627283083207
+Batch 32 / fit,sensitivity,1.8,1.5291230177259316
+Batch 32 / fit,sensitivity,1.85,1.5569547954224445
+Batch 32 / fit,sensitivity,1.9,1.5842726987293854
+Batch 32 / fit,sensitivity,1.95,1.6110908294073336
+Batch 32 / fit,sensitivity,2.0,1.6374227779191513
+Batch 32 / fit,sensitivity,2.05,1.6632816463949318
+Batch 32 / fit,sensitivity,2.1,1.688680070370203
+Batch 32 / fit,sensitivity,2.15,1.7136302393731633
+Batch 32 / fit,sensitivity,2.2,1.7381439164314236
+Batch 32 / fit,sensitivity,2.25,1.762232456563842
+Batch 32 / fit,sensitivity,2.3,1.7859068243185279
+Batch 32 / fit,sensitivity,2.35,1.8091776104139219
+Batch 32 / fit,sensitivity,2.4,1.8320550475360202
+Batch 32 / fit,sensitivity,2.45,1.8545490253412418
+Batch 32 / fit,sensitivity,2.5,1.8766691047111583
+Batch 32 / fit,sensitivity,2.55,1.8984245313022488
+Batch 32 / fit,sensitivity,2.6,1.9198242484310244
+Batch 32 / fit,sensitivity,2.65,1.9408769093322469
+Batch 32 / fit,sensitivity,2.7,1.9615908888255411
+Batch 32 / fit,sensitivity,2.75,1.9819742944234446
+Batch 32 / fit,sensitivity,2.8,2.0020349769118537
+Batch 32 / fit,sensitivity,2.85,2.021780540431858
+Batch 32 / fit,sensitivity,2.9,2.041218352090182
+Batch 32 / fit,sensitivity,2.95,2.0603555511237315
+Batch 32 / fit,sensitivity,3.0,2.0791990576422115
+Batch 32 / fit,sensitivity,3.05,2.0977555809712927
+Batch 32 / fit,sensitivity,3.1,2.1160316276174678
+Batch 32 / fit,sensitivity,3.15,2.134033508874454
+Batch 32 / fit,sensitivity,3.2,2.151767348089831
+Batch 32 / fit,sensitivity,3.25,2.1692390876094727
+Batch 32 / fit,sensitivity,3.3,2.186454495416343
+Batch 32 / fit,sensitivity,3.35,2.2034191714792115
+Batch 32 / fit,sensitivity,3.4,2.2201385538259846
+Batch 32 / fit,sensitivity,3.45,2.23661792435548
+Batch 32 / fit,sensitivity,3.5,2.2528624144006963
+Batch 32 / fit,sensitivity,3.55,2.2688770100558897
+Batch 32 / fit,sensitivity,3.6,2.2846665572790648
+Batch 32 / fit,sensitivity,3.65,2.300235766780859
+Batch 32 / fit,sensitivity,3.7,2.3155892187101763
+Batch 32 / fit,sensitivity,3.75,2.3307313671463605
+Batch 32 / fit,sensitivity,3.8,2.345666544407167
+Batch 32 / fit,sensitivity,3.85,2.360398965181275
+Batch 32 / fit,sensitivity,3.9,2.37493273049364
+Batch 32 / fit,sensitivity,3.95,2.3892718315114996
+Batch 32 / fit,sensitivity,4.0,2.4034201531984727
+Batch 32 / fit,sensitivity,4.05,2.4173814778237674
+Batch 32 / fit,sensitivity,4.1,2.4311594883331593
+Batch 32 / fit,sensitivity,4.15,2.4447577715880544
+Batch 32 / fit,sensitivity,4.2,2.4581798214786144
+Batch 32 / fit,sensitivity,4.25,2.4714290419166254
+Batch 32 / fit,sensitivity,4.3,2.4845087497134926
+Batch 32 / fit,sensitivity,4.35,2.497422177348471
+Batch 32 / fit,sensitivity,4.4,2.510172475631989
+Batch 32 / fit,sensitivity,4.45,2.5227627162686694
+Batch 32 / fit,sensitivity,4.5,2.5351958943244335
+Batch 32 / fit,sensitivity,4.55,2.5474749306018407
+Batch 32 / fit,sensitivity,4.6,2.5596026739276354
+Batch 32 / fit,sensitivity,4.65,2.5715819033562446
+Batch 32 / fit,sensitivity,4.7,2.5834153302928264
+Batch 32 / fit,sensitivity,4.75,2.595105600539264
+Batch 32 / fit,sensitivity,4.8,2.606655296266346
+Batch 32 / fit,sensitivity,4.85,2.6180669379152377
+Batch 32 / fit,sensitivity,4.9,2.6293429860311575
+Batch 32 / fit,sensitivity,4.95,2.6404858430320863
+Batch 32 / fit,sensitivity,5.0,2.6514978549151706
+Batch 32 / fit,sensitivity,5.05,2.6623813129033542
+Batch 32 / fit,sensitivity,5.1,2.6731384550346857
+Batch 32 / fit,sensitivity,5.15,2.683771467696604
+Batch 32 / fit,sensitivity,5.2,2.694282487107415
+Batch 32 / fit,sensitivity,5.25,2.7046736007470695
+Batch 32 / fit,sensitivity,5.3,2.71494684873925
+Batch 32 / fit,sensitivity,5.35,2.7251042251866955
+Batch 32 / fit,sensitivity,5.4,2.7351476794615976
+Batch 32 / fit,sensitivity,5.45,2.7450791174528124
+Batch 32 / fit,sensitivity,5.5,2.754900402771584
+Batch 32 / fit,sensitivity,5.55,2.764613357917364
+Batch 32 / fit,sensitivity,5.6,2.7742197654052614
+Batch 32 / fit,sensitivity,5.65,2.7837213688566016
+Batch 32 / fit,sensitivity,5.7,2.7931198740539758
+Batch 32 / fit,sensitivity,5.75,2.80241694996214
+Batch 32 / fit,sensitivity,5.8,2.811614229716033
+Batch 32 / fit,sensitivity,5.85,2.820713311577148
+Batch 32 / fit,sensitivity,5.9,2.829715759859441
+Batch 32 / fit,sensitivity,5.95,2.8386231058258797
+Batch 32 / fit,sensitivity,6.0,2.8474368485567494
+Batch 32 / fit,sensitivity,6.05,2.856158455790707
+Batch 32 / fit,sensitivity,6.1,2.8647893647396128
+Batch 32 / fit,sensitivity,6.15,2.8733309828780604
+Batch 32 / fit,sensitivity,6.2,2.8817846887085348
+Batch 32 / fit,sensitivity,6.25,2.890151832503069
+Batch 32 / fit,sensitivity,6.3,2.898433737022225
+Batch 32 / fit,sensitivity,6.35,2.9066316982122173
+Batch 32 / fit,sensitivity,6.4,2.9147469858809516
+Batch 32 / fit,sensitivity,6.45,2.9227808443537002
+Batch 32 / fit,sensitivity,6.5,2.9307344931091515
+Batch 32 / fit,sensitivity,6.55,2.9386091273964934
+Batch 32 / fit,sensitivity,6.6,2.946405918834204
+Batch 32 / fit,sensitivity,6.65,2.954126015991169
+Batch 32 / fit,sensitivity,6.7,2.9617705449507308
+Batch 32 / fit,sensitivity,6.75,2.9693406098582633
+Batch 32 / fit,sensitivity,6.8,2.976837293452812
+Batch 32 / fit,sensitivity,6.85,2.9842616575833585
+Batch 32 / fit,sensitivity,6.9,2.9916147437102074
+Batch 32 / fit,sensitivity,6.95,2.9988975733920076
+Batch 32 / fit,sensitivity,7.0,3.006111148758875
+Batch 32 / fit,sensitivity,7.05,3.013256452972087
+Batch 32 / fit,sensitivity,7.1,3.0203344506707794
+Batch 32 / fit,sensitivity,7.15,3.0273460884060883
+Batch 32 / fit,sensitivity,7.2,3.0342922950631315
+Batch 32 / fit,sensitivity,7.25,3.04117398227123
+Batch 32 / fit,sensitivity,7.3,3.04799204480276
+Batch 32 / fit,sensitivity,7.35,3.0547473609609828
+Batch 32 / fit,sensitivity,7.4,3.0614407929572236
+Batch 32 / fit,sensitivity,7.45,3.0680731872777276
+Batch 32 / fit,sensitivity,7.5,3.074645375040528
+Batch 32 / fit,sensitivity,7.55,3.0811581723426356
+Batch 32 / fit,sensitivity,7.6,3.0876123805978666
+Batch 32 / fit,sensitivity,7.65,3.0940087868655817
+Batch 32 / fit,sensitivity,7.7,3.100348164170646
+Batch 32 / fit,sensitivity,7.75,3.106631271814855
+Batch 32 / fit,sensitivity,7.8,3.1128588556801176
+Batch 32 / fit,sensitivity,7.85,3.119031648523626
+Batch 32 / fit,sensitivity,7.9,3.125150370265276
+Batch 32 / fit,sensitivity,7.95,3.131215728267562
+Batch 32 / fit,sensitivity,8.0,3.1372284176081866
+Batch 32 / fit,sensitivity,8.05,3.1431891213455927
+Batch 32 / fit,sensitivity,8.1,3.1490985107776424
+Batch 32 / fit,sensitivity,8.15,3.154957245693643
+Batch 32 / fit,sensitivity,8.2,3.1607659746199177
+Batch 32 / fit,sensitivity,8.25,3.166525335059116
+Batch 32 / fit,sensitivity,8.3,3.172235953723451
+Batch 32 / fit,sensitivity,8.35,3.1778984467620357
+Batch 32 / fit,sensitivity,8.4,3.183513419982497
+Batch 32 / fit,sensitivity,8.45,3.1890814690670366
+Batch 32 / fit,sensitivity,8.5,3.194603179783093
+Batch 32 / fit,sensitivity,8.55,3.2000791281887704
+Batch 32 / fit,sensitivity,8.6,3.205509880833175
+Batch 32 / fit,sensitivity,8.65,3.2108959949518194
+Batch 32 / fit,sensitivity,8.7,3.2162380186572217
+Batch 32 / fit,sensitivity,8.75,3.221536491124845
+Batch 32 / fit,sensitivity,8.8,3.2267919427745086
+Batch 32 / fit,sensitivity,8.85,3.232004895447397
+Batch 32 / fit,sensitivity,8.9,3.2371758625787934
+Batch 32 / fit,sensitivity,8.95,3.242305349366654
+Batch 32 / fit,sensitivity,9.0,3.247393852936143
+Batch 32 / fit,sensitivity,9.05,3.2524418625002425
+Batch 32 / fit,sensitivity,9.1,3.257449859516535
+Batch 32 / fit,sensitivity,9.15,3.2624183178402832
+Batch 32 / fit,sensitivity,9.2,3.267347703873891
+Batch 32 / fit,sensitivity,9.25,3.2722384767128516
+Batch 32 / fit,sensitivity,9.3,3.2770910882882838
+Batch 32 / fit,sensitivity,9.35,3.281905983506145
+Batch 32 / fit,sensitivity,9.4,3.286683600383203
+Batch 32 / fit,sensitivity,9.45,3.291424370179872
+Batch 32 / fit,sensitivity,9.5,3.2961287175299803
+Batch 32 / fit,sensitivity,9.55,3.3007970605675583
+Batch 32 / fit,sensitivity,9.6,3.3054298110507316
+Batch 32 / fit,sensitivity,9.65,3.3100273744827877
+Batch 32 / fit,sensitivity,9.7,3.3145901502304924
+Batch 32 / fit,sensitivity,9.75,3.3191185316397354
+Batch 32 / fit,sensitivity,9.8,3.3236129061485666
+Batch 32 / fit,sensitivity,9.85,3.328073655397699
+Batch 32 / fit,sensitivity,9.9,3.3325011553385346
+Batch 32 / fit,sensitivity,9.95,3.3368957763387903
+Batch 32 / fit,sensitivity,10.0,3.3412578832857798
+Batch 32 / fit,sensitivity,10.05,3.3455878356873985
+Batch 32 / fit,sensitivity,10.1,3.349885987770903
+Batch 32 / fit,sensitivity,10.15,3.354152688579508
+Batch 32 / fit,sensitivity,10.2,3.3583882820668767
+Batch 32 / fit,sensitivity,10.25,3.3625931071895465
+Batch 32 / fit,sensitivity,10.3,3.3667674979973543
+Batch 32 / fit,sensitivity,10.35,3.370911783721903
+Batch 32 / fit,sensitivity,10.4,3.3750262888631193
+Batch 32 / fit,sensitivity,10.45,3.3791113332739515
+Batch 32 / fit,sensitivity,10.5,3.383167232243259
+Batch 32 / fit,sensitivity,10.55,3.38719429657693
+Batch 32 / fit,sensitivity,10.6,3.3911928326772753
+Batch 32 / fit,sensitivity,10.65,3.3951631426207443
+Batch 32 / fit,sensitivity,10.7,3.399105524233995
+Batch 32 / fit,sensitivity,10.75,3.4030202711683706
+Batch 32 / fit,sensitivity,10.8,3.406907672972812
+Batch 32 / fit,sensitivity,10.85,3.410768015165246
+Batch 32 / fit,sensitivity,10.9,3.4146015793024955
+Batch 32 / fit,sensitivity,10.95,3.418408643048728
+Batch 32 / fit,sensitivity,11.0,3.422189480242501
+Batch 32 / fit,sensitivity,11.05,3.425944360962419
+Batch 32 / fit,sensitivity,11.1,3.4296735515914474
+Batch 32 / fit,sensitivity,11.15,3.4333773148799067
+Batch 32 / fit,sensitivity,11.2,3.4370559100071874
+Batch 32 / fit,sensitivity,11.25,3.440709592642206
+Batch 32 / fit,sensitivity,11.3,3.4443386150026396
+Batch 32 / fit,sensitivity,11.35,3.4479432259129665
+Batch 32 / fit,sensitivity,11.4,3.451523670861337
+Batch 32 / fit,sensitivity,11.45,3.455080192055302
+Batch 32 / fit,sensitivity,11.5,3.4586130284764365
+Batch 32 / fit,sensitivity,11.55,3.462122415933866
+Batch 32 / fit,sensitivity,11.6,3.4656085871167366
+Batch 32 / fit,sensitivity,11.65,3.469071771645643
+Batch 32 / fit,sensitivity,11.7,3.472512196123049
+Batch 32 / fit,sensitivity,11.75,3.475930084182708
+Batch 32 / fit,sensitivity,11.8,3.479325656538124
+Batch 32 / fit,sensitivity,11.85,3.482699131030063
+Batch 32 / fit,sensitivity,11.9,3.486050722673136
+Batch 32 / fit,sensitivity,11.95,3.489380643701486
+Batch 32 / fit,sensitivity,12.0,3.492689103613588
+Batch 32 / fit,Blok 1,1,1.0
+Batch 32 / fit,Blok 1,2,1.7102597487646414
+Batch 32 / fit,Blok 1,4,2.4174977909888242
+Batch 32 / fit,Blok 1,6,2.697304050799802
+Batch 32 / fit,Blok 1,8,3.1090787235266704
+Batch 32 / fit,Blok 1,12,3.1114999273229964
+Batch 32 / fit,Blok 2,1,1.0
+Batch 32 / fit,Blok 2,2,1.9462118478675088
+Batch 32 / fit,Blok 2,4,2.578965981829889
+Batch 32 / fit,Blok 2,6,2.8699726362107083
+Batch 32 / fit,Blok 2,8,3.3712105352577035
+Batch 32 / fit,Blok 2,12,3.410110794637124
+Batch 32 / fit,Blok 3,1,1.0
+Batch 32 / fit,Blok 3,2,1.7535003445831354
+Batch 32 / fit,Blok 3,4,2.5167094550094067
+Batch 32 / fit,Blok 3,6,2.9866723329226166
+Batch 32 / fit,Blok 3,8,3.3990784099120637
+Batch 32 / fit,Blok 3,12,3.43487149799131
+Batch 32 / fit,Geometric mean,1,1.0
+Batch 32 / fit,Geometric mean,2,1.800470516880176
+Batch 32 / fit,Geometric mean,4,2.5035038295434355
+Batch 32 / fit,Geometric mean,6,2.84882046047306
+Batch 32 / fit,Geometric mean,8,3.290482553045085
+Batch 32 / fit,Geometric mean,12,3.315504280775007
+Batch 32 / residual,Nol,1,0
+Batch 32 / residual,Nol,12,0
+Batch 32 / residual,primary dalam fit,1,0.0
+Batch 32 / residual,primary dalam fit,2,0.15000746581759028
+Batch 32 / residual,primary dalam fit,4,0.05753441409006532
+Batch 32 / residual,primary dalam fit,6,-0.06534893461968316
+Batch 32 / residual,primary di luar fit,8,0.06788309521090996
+Batch 32 / residual,primary di luar fit,12,-0.2885402973097051
+Batch 32 / residual,sensitivity dalam fit,1,0.0
+Batch 32 / residual,sensitivity dalam fit,2,0.16304773896102476
+Batch 32 / residual,sensitivity dalam fit,4,0.10008367634496285
+Batch 32 / residual,sensitivity dalam fit,6,0.0013836119163106453
+Batch 32 / residual,sensitivity dalam fit,8,0.1532541354368986
+Batch 32 / residual,sensitivity dalam fit,12,-0.17718482283858084

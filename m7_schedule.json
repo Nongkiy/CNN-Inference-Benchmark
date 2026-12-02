@@ -1,0 +1,473 @@
+{
+  "schema": 1,
+  "seed": 20261202,
+  "machine_id": "primary-01",
+  "warmup": 20,
+  "iterations": 100,
+  "runs": [
+    {
+      "block": 1,
+      "position": 1,
+      "config": "C8b1"
+    },
+    {
+      "block": 1,
+      "position": 2,
+      "config": "C2b1"
+    },
+    {
+      "block": 1,
+      "position": 3,
+      "config": "C8b8"
+    },
+    {
+      "block": 1,
+      "position": 4,
+      "config": "C1b8"
+    },
+    {
+      "block": 1,
+      "position": 5,
+      "config": "Eb1"
+    },
+    {
+      "block": 1,
+      "position": 6,
+      "config": "C4b1"
+    },
+    {
+      "block": 1,
+      "position": 7,
+      "config": "Wb1"
+    },
+    {
+      "block": 1,
+      "position": 8,
+      "config": "C8b32"
+    },
+    {
+      "block": 1,
+      "position": 9,
+      "config": "Wb8"
+    },
+    {
+      "block": 1,
+      "position": 10,
+      "config": "C4b32"
+    },
+    {
+      "block": 1,
+      "position": 11,
+      "config": "Tb8"
+    },
+    {
+      "block": 1,
+      "position": 12,
+      "config": "C6b32"
+    },
+    {
+      "block": 1,
+      "position": 13,
+      "config": "Tb1"
+    },
+    {
+      "block": 1,
+      "position": 14,
+      "config": "C1b32"
+    },
+    {
+      "block": 1,
+      "position": 15,
+      "config": "C12b1"
+    },
+    {
+      "block": 1,
+      "position": 16,
+      "config": "Tb32"
+    },
+    {
+      "block": 1,
+      "position": 17,
+      "config": "C6b8"
+    },
+    {
+      "block": 1,
+      "position": 18,
+      "config": "Wb32"
+    },
+    {
+      "block": 1,
+      "position": 19,
+      "config": "C1b1"
+    },
+    {
+      "block": 1,
+      "position": 20,
+      "config": "C2b8"
+    },
+    {
+      "block": 1,
+      "position": 21,
+      "config": "Eb32"
+    },
+    {
+      "block": 1,
+      "position": 22,
+      "config": "C6b1"
+    },
+    {
+      "block": 1,
+      "position": 23,
+      "config": "C4b8"
+    },
+    {
+      "block": 1,
+      "position": 24,
+      "config": "C12b8"
+    },
+    {
+      "block": 1,
+      "position": 25,
+      "config": "C12b32"
+    },
+    {
+      "block": 1,
+      "position": 26,
+      "config": "C2b32"
+    },
+    {
+      "block": 1,
+      "position": 27,
+      "config": "Eb8"
+    },
+    {
+      "block": 2,
+      "position": 1,
+      "config": "C6b32"
+    },
+    {
+      "block": 2,
+      "position": 2,
+      "config": "C4b32"
+    },
+    {
+      "block": 2,
+      "position": 3,
+      "config": "C1b32"
+    },
+    {
+      "block": 2,
+      "position": 4,
+      "config": "Tb1"
+    },
+    {
+      "block": 2,
+      "position": 5,
+      "config": "C12b1"
+    },
+    {
+      "block": 2,
+      "position": 6,
+      "config": "C6b8"
+    },
+    {
+      "block": 2,
+      "position": 7,
+      "config": "Tb32"
+    },
+    {
+      "block": 2,
+      "position": 8,
+      "config": "Wb32"
+    },
+    {
+      "block": 2,
+      "position": 9,
+      "config": "Tb8"
+    },
+    {
+      "block": 2,
+      "position": 10,
+      "config": "C6b1"
+    },
+    {
+      "block": 2,
+      "position": 11,
+      "config": "C12b32"
+    },
+    {
+      "block": 2,
+      "position": 12,
+      "config": "C2b8"
+    },
+    {
+      "block": 2,
+      "position": 13,
+      "config": "C1b1"
+    },
+    {
+      "block": 2,
+      "position": 14,
+      "config": "Eb32"
+    },
+    {
+      "block": 2,
+      "position": 15,
+      "config": "C12b8"
+    },
+    {
+      "block": 2,
+      "position": 16,
+      "config": "C2b32"
+    },
+    {
+      "block": 2,
+      "position": 17,
+      "config": "C4b8"
+    },
+    {
+      "block": 2,
+      "position": 18,
+      "config": "Eb8"
+    },
+    {
+      "block": 2,
+      "position": 19,
+      "config": "C2b1"
+    },
+    {
+      "block": 2,
+      "position": 20,
+      "config": "C8b32"
+    },
+    {
+      "block": 2,
+      "position": 21,
+      "config": "C8b1"
+    },
+    {
+      "block": 2,
+      "position": 22,
+      "config": "C8b8"
+    },
+    {
+      "block": 2,
+      "position": 23,
+      "config": "C1b8"
+    },
+    {
+      "block": 2,
+      "position": 24,
+      "config": "Wb8"
+    },
+    {
+      "block": 2,
+      "position": 25,
+      "config": "Wb1"
+    },
+    {
+      "block": 2,
+      "position": 26,
+      "config": "Eb1"
+    },
+    {
+      "block": 2,
+      "position": 27,
+      "config": "C4b1"
+    },
+    {
+      "block": 3,
+      "position": 1,
+      "config": "C12b8"
+    },
+    {
+      "block": 3,
+      "position": 2,
+      "config": "C6b1"
+    },
+    {
+      "block": 3,
+      "position": 3,
+      "config": "C4b8"
+    },
+    {
+      "block": 3,
+      "position": 4,
+      "config": "Eb32"
+    },
+    {
+      "block": 3,
+      "position": 5,
+      "config": "Eb8"
+    },
+    {
+      "block": 3,
+      "position": 6,
+      "config": "C2b8"
+    },
+    {
+      "block": 3,
+      "position": 7,
+      "config": "C12b32"
+    },
+    {
+      "block": 3,
+      "position": 8,
+      "config": "C1b1"
+    },
+    {
+      "block": 3,
+      "position": 9,
+      "config": "C2b32"
+    },
+    {
+      "block": 3,
+      "position": 10,
+      "config": "C4b1"
+    },
+    {
+      "block": 3,
+      "position": 11,
+      "config": "C2b1"
+    },
+    {
+      "block": 3,
+      "position": 12,
+      "config": "C8b1"
+    },
+    {
+      "block": 3,
+      "position": 13,
+      "config": "C8b8"
+    },
+    {
+      "block": 3,
+      "position": 14,
+      "config": "Eb1"
+    },
+    {
+      "block": 3,
+      "position": 15,
+      "config": "C8b32"
+    },
+    {
+      "block": 3,
+      "position": 16,
+      "config": "Wb1"
+    },
+    {
+      "block": 3,
+      "position": 17,
+      "config": "C1b8"
+    },
+    {
+      "block": 3,
+      "position": 18,
+      "config": "Wb8"
+    },
+    {
+      "block": 3,
+      "position": 19,
+      "config": "C12b1"
+    },
+    {
+      "block": 3,
+      "position": 20,
+      "config": "C4b32"
+    },
+    {
+      "block": 3,
+      "position": 21,
+      "config": "C6b32"
+    },
+    {
+      "block": 3,
+      "position": 22,
+      "config": "Wb32"
+    },
+    {
+      "block": 3,
+      "position": 23,
+      "config": "Tb32"
+    },
+    {
+      "block": 3,
+      "position": 24,
+      "config": "C1b32"
+    },
+    {
+      "block": 3,
+      "position": 25,
+      "config": "Tb8"
+    },
+    {
+      "block": 3,
+      "position": 26,
+      "config": "C6b8"
+    },
+    {
+      "block": 3,
+      "position": 27,
+      "config": "Tb1"
+    }
+  ],
+  "eta_note": "Historical mean * 120 + 20 s process overhead; W uses Event proxy. Estimate only; refine from completed durations.",
+  "estimated_process_seconds": {
+    "C1b1": 26.376929000369273,
+    "C1b32": 223.17310123979115,
+    "C1b8": 65.2294907601783,
+    "C12b1": 22.448372240085156,
+    "C12b32": 86.51133295993786,
+    "C12b8": 32.14743176000193,
+    "C2b1": 24.588113119616175,
+    "C2b32": 137.72464783987962,
+    "C2b8": 46.97348503975663,
+    "C4b1": 22.908124759956262,
+    "C4b32": 95.4084519203985,
+    "C4b8": 38.22694279991556,
+    "C6b1": 22.808903960278258,
+    "C6b32": 87.76393483954016,
+    "C6b8": 36.37822016037535,
+    "C8b1": 22.300050920015202,
+    "C8b32": 80.2997459600214,
+    "C8b8": 33.948529519629666,
+    "Eb1": 20.448943616771697,
+    "Eb32": 24.430961740112306,
+    "Eb8": 21.436261795425416,
+    "Tb1": 20.49323804010637,
+    "Tb32": 24.785566159687004,
+    "Tb8": 21.529112480254845,
+    "Wb1": 20.448943616771697,
+    "Wb8": 21.436261795425416,
+    "Wb32": 24.430961740112306
+  },
+  "eta_sources": {
+    "C1b1": "results/cpu_b1_20261201_192155_441972.csv",
+    "C1b32": "results/cpu_b32_20261201_192628_921674.csv",
+    "C1b8": "results/cpu_b8_20261201_192254_493805.csv",
+    "C12b1": "results/cpu_full_t12_b1_20261202_102321_398722.csv",
+    "C12b32": "results/cpu_full_t12_b32_20261202_102508_542315.csv",
+    "C12b8": "results/cpu_full_t12_b8_20261202_102347_926787.csv",
+    "C2b1": "results/cpu_full_t2_b1_20261202_101335_416177.csv",
+    "C2b32": "results/cpu_full_t2_b32_20261202_101631_480016.csv",
+    "C2b8": "results/cpu_full_t2_b8_20261202_101418_944490.csv",
+    "C4b1": "results/cpu_full_t4_b1_20261202_101648_516805.csv",
+    "C4b32": "results/cpu_full_t4_b32_20261202_101852_702508.csv",
+    "C4b8": "results/cpu_full_t4_b8_20261202_101721_894431.csv",
+    "C6b1": "results/cpu_full_t6_b1_20261202_101910_109028.csv",
+    "C6b32": "results/cpu_full_t6_b32_20261202_102104_348087.csv",
+    "C6b8": "results/cpu_full_t6_b8_20261202_101941_833135.csv",
+    "C8b1": "results/cpu_full_t8_b1_20261202_102120_977016.csv",
+    "C8b32": "results/cpu_full_t8_b32_20261202_102304_472740.csv",
+    "C8b8": "results/cpu_full_t8_b8_20261202_102149_264080.csv",
+    "Eb1": "results/gpu_full_compute_b1_20261202_104700_687373.csv",
+    "Eb32": "results/gpu_full_compute_b32_20261202_104736_351130.csv",
+    "Eb8": "results/gpu_full_compute_b8_20261202_104716_994104.csv",
+    "Tb1": "results/gpu_full_transfer_b1_20261202_104751_696304.csv",
+    "Tb32": "results/gpu_full_transfer_b32_20261202_104827_783869.csv",
+    "Tb8": "results/gpu_full_transfer_b8_20261202_104808_057828.csv",
+    "Wb1": "Event proxy: results/gpu_full_compute_b1_20261202_104700_687373.csv",
+    "Wb8": "Event proxy: results/gpu_full_compute_b8_20261202_104716_994104.csv",
+    "Wb32": "Event proxy: results/gpu_full_compute_b32_20261202_104736_351130.csv"
+  }
+}
