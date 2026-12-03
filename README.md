@@ -1,8 +1,13 @@
 # Performance Evaluation of CNN Inference on Single-Thread CPU, Multi-Thread CPU, and GPU Architectures: A Benchmark Study Using Pretrained ResNet-18
 
 This academic Computer Architecture study evaluates how configured CPU threads, CUDA execution and batch size affect ResNet-18 inference. It measures latency, throughput, paired speedup, configured-thread efficiency and descriptive Amdahl fits.
+## Academic Disclaimer
 
-This candidate is prepared for a PRIVATE GitHub repository. It contains the original benchmark implementations, 81 official CSVs and approved analysis tables and figures. Private experiment manifests remain in the research archive. The owner intentionally withholds the original photograph. Repository users must supply their own authorized image and prepare the pretrained checkpoint separately.
+This project was developed as a university coursework assignment for a Computer Architecture course. It is intended for educational and academic purposes.
+
+The benchmark results are specific to the tested hardware, software environment, and experimental conditions. They should not be interpreted as universal performance claims or production-grade recommendations.
+
+This repository contains the source code, experimental results, and supporting documentation for a university Computer Architecture coursework project. It contains the original benchmark implementations, 81 official CSVs and approved analysis tables and figures. Private experiment manifests remain in the research archive. The owner intentionally withholds the original photograph. Repository users must supply their own authorized image and prepare the pretrained checkpoint separately.
 
 ## Architecture and research questions
 
@@ -95,4 +100,4 @@ The evidence covers one laptop, one repeated image, FP32 and three runs per conf
 
 Model provenance and package compatibility refer to the official PyTorch sources recorded in [asset preparation](docs/ASSETS.md) and [environment documentation](ENVIRONMENT.md). External links have not been rechecked during this offline preparation.
 
-Authorship and citation metadata await owner confirmation. The owner has deferred software license selection. No LICENSE or CITATION.cff is included. Private visibility controls access and does not assign a software license. Before submission, the lecturer needs appropriate GitHub access. A repository link in the report alone does not grant access. The owner must authorize any external upload.
+This repository is publicly accessible for academic assessment and educational reference. No explicit software license has been assigned. Public accessibility does not imply unrestricted permission to redistribute or modify the project.
